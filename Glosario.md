@@ -3,7 +3,9 @@
 
 **------------A-------------**
 
-Agile>
+Agile.
+
+Es un concepto de gestión de proyectos desarrollado para proporcionar a los gestores de proyectos una forma más flexible y eficiente de comercializar productos más rápido. El significado de Agile (ágil) es la capacidad de moverse rápida y fácilmente.
 
 AKS>
 
