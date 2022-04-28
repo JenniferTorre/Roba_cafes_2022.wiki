@@ -12,11 +12,17 @@ Conceptos básicos de Kubernetes de Azure Kubernetes Service (AKS)
 Kubernetes proporciona una programación de confianza de cargas de trabajo de aplicaciones tolerantes a errores. Azure Kubernetes Service (AKS) es una oferta administrada de Kubernetes que simplifica aún más la implementación y administración de aplicaciones basadas en contenedores.
 (https://docs.microsoft.com/es-es/azure/aks/concepts-clusters-workloads)
 
-AKAMAI>
+AKAMAI
 
-Appliance>
+Akamai duplica y almacena el contenido del servidor de una empresa cliente (por ejemplo, ACME) en sus propios servidores. Cuando un usuario (cliente navegador) quiere acceder a ese contenido (normalmente medios digitales como por ejemplo Audio, Gráficos, Animación, Vídeo), todo o parte es descargado desde un servidor de Akamai en lugar del de ACME.
+https://es.wikipedia.org/wiki/Akamai
 
-ARR de Fénix>
+Appliance
+
+También llamado servidor de dispositivo , un servidor especializado que está diseñado para facilitar la instalación y el mantenimiento. 
+https://www.webopedia.com/definitions/server-appliance/
+
+ARR de Fénix
 
 Ases>
 
