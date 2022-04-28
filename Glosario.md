@@ -3,11 +3,14 @@
 
 **------------A-------------**
 
-Agile.
+Agile
 
 Es un concepto de gestión de proyectos desarrollado para proporcionar a los gestores de proyectos una forma más flexible y eficiente de comercializar productos más rápido. El significado de Agile (ágil) es la capacidad de moverse rápida y fácilmente.(https://www.wrike.com/es/project-management-guide/fundamentos-de-la-metodologia-agile/)
 
-AKS>
+Conceptos básicos de Kubernetes de Azure Kubernetes Service (AKS)
+
+Kubernetes proporciona una programación de confianza de cargas de trabajo de aplicaciones tolerantes a errores. Azure Kubernetes Service (AKS) es una oferta administrada de Kubernetes que simplifica aún más la implementación y administración de aplicaciones basadas en contenedores.
+(https://docs.microsoft.com/es-es/azure/aks/concepts-clusters-workloads)
 
 AKAMAI>
 
