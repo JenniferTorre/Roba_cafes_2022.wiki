@@ -3,13 +3,16 @@
 
 **------------A-------------**
 
+Agile>
+
 AKS>
 
-Ases>
+AKAMAI>
 
 ARR de Fénix>
 
-Agile>
+Ases>
+
 
 **------------B------------**
 
@@ -18,11 +21,16 @@ Agile>
 
 Casuistica>
 
-CRQ>
+CDN>
+
+CLOUDFARE
+
+CMDB>
 
 Codeo>
 
-CMDB>
+CRQ>
+
 
 **------------D------------**
 
