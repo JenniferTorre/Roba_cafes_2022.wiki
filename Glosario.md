@@ -29,19 +29,18 @@ CLOUDFARE
 
 CMDB>
 
-Codeo>
+Coveo>
 
 CRQ>
 
 
 **------------D------------**
 
-Dominio productivo adobe>
+AEM>
 
 
 **------------E------------**
 
-EDN>
 
 
 **------------F------------**
@@ -81,8 +80,6 @@ MTG>
 
 **------------N------------**
 
-Newflaves>
-
 **------------Ñ------------**
 
 **------------O------------**
@@ -93,7 +90,7 @@ Owner>
 
 **------------P------------**
 
-Prueba de concepto/prueba conceptual>
+Prueba de concepto/prueba conceptual POC>
 
 **------------Q------------**
 
@@ -103,21 +100,19 @@ Query>
 
 **------------S------------**
 
-SCRAM>
+SCRUM>
 
 SAP>
 
 Servicios extendidos>
 
-Sources (cambio)>
+Sources (cambio)> coveo
 
 SGCAM>
 
-Service now>
+ServiceNow>
 
 **------------T------------**
-
-TLS>
 
 TLS 1.2>
 
@@ -131,7 +126,7 @@ Vapps
 
 **------------W------------**
 
-WAF de Akami>
+WAF de Akamai>
 
 Workaround>
 
