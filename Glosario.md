@@ -9,6 +9,8 @@ AKS>
 
 AKAMAI>
 
+Appliance>
+
 ARR de Fénix>
 
 Ases>
