@@ -109,7 +109,7 @@ Vapps
 
 **------------W------------**
 
-Wal de Akami>
+WAF de Akami>
 
 Workaround>
 
