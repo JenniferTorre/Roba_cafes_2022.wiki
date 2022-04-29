@@ -1,7 +1,7 @@
 # GLOSARIO
 ## Términos y definiciones
 
-**------------A-------------**
+**------------A-------------**hola soy pepelu 
 
 **Agile**> Metodología para el desarrollo de proyectos que precisan de rapidez y flexibilidad.
 
