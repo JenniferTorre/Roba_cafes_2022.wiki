@@ -21,7 +21,9 @@
 **AKAMAI**> Es una corporación que provee, entre otros servicios, una plataforma de computación distribuida para la entrega de contenidos global de 
             Internet y el reparto de aplicaciones.
 
-**Appliance**>
+**Appliance**> Un software appliance o dispositivo de software (aplicación informática) es una pila de aplicaciones que contiene el sistema operativo, 
+               el software de aplicación y las dependencias necesarias, además de la configuración y los archivos de datos necesarios para el 
+               funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
 **ARR de Fénix**>
 
