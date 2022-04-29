@@ -4,8 +4,8 @@
 **------------A-------------**
 
 Agile> Metodología para el desarrollo de proyectos que precisan de rapidez y flexibilidad.
-       Las principales ventajas del ‘agile’ son:
 
+          Las principales ventajas del ‘agile’ son:
        1. Mejora la calidad: Minimiza los errores en los entregables y mejora la experiencia y las funcionalidad para el cliente.
        2. Mayor compromiso: Mejora la satisfacción del empleado y genera conciencia de equipo.
        3. Rapidez: Acorta los ciclos de producción y minimiza los tiempos de reacción y toma de decisiones.
