@@ -18,7 +18,8 @@
      Kubernetes, que está disponible en la nube pública de Microsoft Azure. Una organización puede usar AKS para implementar, escalar y administrar 
      los contenedores de Docker y las aplicaciones basadas en contenedores en un grupo de hosts de contenedores.
 
-**AKAMAI**> 
+**AKAMAI**> Es una corporación que provee, entre otros servicios, una plataforma de computación distribuida para la entrega de contenidos global de 
+            Internet y el reparto de aplicaciones.
 
 **Appliance**>
 
