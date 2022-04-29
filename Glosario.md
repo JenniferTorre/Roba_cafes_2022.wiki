@@ -3,15 +3,23 @@
 
 **------------A-------------**
 
-Agile
+Agile> Metodología para el desarrollo de proyectos que precisan de rapidez y flexibilidad.
+       Las principales ventajas del ‘agile’ son:
 
-AKS
+       1. **Mejora la calidad:** Minimiza los errores en los entregables y mejora la experiencia y las funcionalidad para el cliente.
+       2. **Mayor compromiso:** Mejora la satisfacción del empleado y genera conciencia de equipo.
+       3. ****Rapidez:**** Acorta los ciclos de producción y minimiza los tiempos de reacción y toma de decisiones.
+       4. ****Aumento de la productividad:**** Al asignar mejor los recursos, y de forma más dinámica, mejora la producción según las prioridades que 
+          tenga la empresa.
 
-AKAMAI
 
-Appliance
+AKS> 
 
-ARR de Fénix
+AKAMAI> 
+
+Appliance>
+
+ARR de Fénix>
 
 Ases>
 
