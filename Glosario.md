@@ -3,7 +3,7 @@
 
 **------------A-------------**
 
-AEM>
+**AEM>**
 
 **Agile**> Metodología para el desarrollo de proyectos que precisan de rapidez y flexibilidad.
 
@@ -29,13 +29,13 @@ AEM>
 
 **ARR de Fénix**>
 
-Ases>
+**Ases>**
 
 **------------B------------**
 
 **Bitbucket**> como un git.
 
-Balanceador de Cargas> 
+**Balanceador de Cargas> **
 
 **------------C------------**
 
@@ -65,7 +65,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **------------F------------**
 
-Forzadas en código>
+**Forzadas en código>**
 
 **Frontales Web "Front end"**> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
 
@@ -89,7 +89,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **------------J------------**
 
-Jira>
+**Jira>**
 
 **------------K------------**
 
@@ -111,7 +111,7 @@ Jira>
 
 **------------O------------**
 
-OMI> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
+**OMI>** "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
 **Owner>**
 
@@ -159,8 +159,7 @@ OMI> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel 
 
 **WAF de Akamai>**
  
-**Workaround**> Método temporal o solución alternativa. 
-Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
+**Workaround**> Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
 ------------X------------
 
