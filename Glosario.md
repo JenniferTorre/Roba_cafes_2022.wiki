@@ -73,7 +73,7 @@ F5>
 
 **------------H------------**
 
-HPSA> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
+**HPSA**> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
 **------------I------------**
 
