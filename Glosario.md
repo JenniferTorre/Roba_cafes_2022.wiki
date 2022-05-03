@@ -113,7 +113,7 @@ Prueba de concepto/prueba conceptual POC/Proof of concept> es una implementació
 
 **------------Q------------**
 
-Query>
+Query> es una petición precisa para obtener información en una base de datos o sistema de información.
 
 **------------R------------**
 
