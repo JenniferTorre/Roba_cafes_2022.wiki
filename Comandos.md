@@ -2,7 +2,6 @@
 
 INDICE
 ---------------------------------------------------------------------------------------------------------------------------------------------
-[A](#A) 
 [1.información del sistema](##1.) 
 
 Información del sistema
@@ -65,7 +64,7 @@ Información del sistema
 
 
 
-## 1. Información del sistema
+## 1. ## Información del sistema
 
 arch: mostrar la arquitectura de la máquina (1).
 
