@@ -42,7 +42,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **CLOUDFlARE**> Empresa estadounidense que proporciona una red de entrega de contenido, servicios de seguridad de Internet y servicios de servidores de nombres de dominio distribuidos, localizados entre el visitante y el proveedor de alojamiento del usuario de Cloudflare, y que actúan como proxy inverso para sitios web.
 **En el contexto en el que hemos visto Cloudflare es como CDN**
 
-CMDB>
+**CMDB**> Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
 Coveo>
 
