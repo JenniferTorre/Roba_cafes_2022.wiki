@@ -11,9 +11,13 @@
 
 **### Información del sistema**
 arch: mostrar la arquitectura de la máquina (1).
+
 uname -m: mostrar la arquitectura de la máquina (2).
+
 uname -r: mostrar la versión del kernel usado.
+
 dmidecode -q: mostrar los componentes (hardware) del sistema.
+
 hdparm -i /dev/hda: mostrar las características de un disco duro.
 hdparm -tT /dev/sda: realizar prueba de lectura en un disco duro.
 cat /proc/cpuinfo: mostrar información de la CPU.
