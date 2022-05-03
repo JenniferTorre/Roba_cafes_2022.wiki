@@ -49,7 +49,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **Coveo**> Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
 
-**CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar
+**CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
 
 
 **------------D------------**
@@ -64,7 +64,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 Forzadas en código>
 
-Frontales Web "Front end"> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
+**Frontales Web "Front end"**> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
 
 **F5**> El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
@@ -73,7 +73,7 @@ Frontales Web "Front end"> es la capa que se encuentra por encima del Back-end, 
 
 **------------H------------**
 
-HPSA>
+**HPSA**> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
 **------------I------------**
 
@@ -89,9 +89,9 @@ ITIL>
 
 **------------L------------**
 
-LSR>informe al cliente de como esta el servicio.
+**LSR**>informe al cliente de como esta el servicio.
 
-Legacy "bios"> el proceso de arranque utilizado por el firmware del BIOS.
+**Legacy "bios"**> el proceso de arranque utilizado por el firmware del BIOS.
 
 **------------M------------**
 
@@ -109,11 +109,11 @@ Owner>
 
 **------------P------------**
 
-Prueba de concepto/prueba conceptual POC>
+**Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
 **------------Q------------**
 
-Query>
+**Query**> es una petición precisa para obtener información en una base de datos o sistema de información.
 
 **------------R------------**
 
