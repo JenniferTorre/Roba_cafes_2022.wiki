@@ -3,6 +3,8 @@
 
 **------------A-------------**
 
+AEM>
+
 **Agile**> Metodología para el desarrollo de proyectos que precisan de rapidez y flexibilidad.
 
           Las principales ventajas del ‘agile’ son:
@@ -36,11 +38,13 @@ Prueba Andrea
 
 Casuistica>
 
-CDN>
+**CDN**> Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
+En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
 
-CLOUDFARE
+**CLOUDFlARE**> Empresa estadounidense que proporciona una red de entrega de contenido, servicios de seguridad de Internet y servicios de servidores de nombres de dominio distribuidos, localizados entre el visitante y el proveedor de alojamiento del usuario de Cloudflare, y que actúan como proxy inverso para sitios web.
+**En el contexto en el que hemos visto Cloudflare es como CDN**
 
-CMDB>
+**CMDB**> Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
 Coveo>
 
@@ -49,7 +53,6 @@ CRQ>
 
 **------------D------------**
 
-AEM>
 
 
 **------------E------------**
@@ -85,6 +88,7 @@ ITIL>
 
 **------------L------------**
 
+LSR>informe al cliente de como esta el servicio.
 Legacy>
 
 **------------M------------**
@@ -135,13 +139,13 @@ URL Stage>
 
 **------------V------------**
 
-Vapps
+**vApps**> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 **------------W------------**
 
 WAF de Akamai>
-
-Workaround> Método temporal o solución alternativa. 
+ 
+**Workaround**> Método temporal o solución alternativa. 
 Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
 ------------X------------
