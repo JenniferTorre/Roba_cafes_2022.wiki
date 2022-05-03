@@ -90,8 +90,6 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
-**Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
-
 **------------J------------**
 
 **Jira>**
@@ -107,6 +105,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Legacy "bios"**> el proceso de arranque utilizado por el firmware del BIOS.
 
 **------------M------------**
+
+**Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
 
 **MTG>**
 
