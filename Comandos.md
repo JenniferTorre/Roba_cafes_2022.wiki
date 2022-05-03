@@ -9,7 +9,7 @@
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 
-**### Información del sistema**
+## Información del sistema
 
 arch: mostrar la arquitectura de la máquina (1).
 
@@ -52,7 +52,7 @@ date 041217002011.00: colocar (declarar, ajustar) fecha y hora.
 clock -w: guardar los cambios de fecha en la BIOS.
 
 
-**### Apagar **(Reiniciar Sistema o Cerrar Sesión)
+## Apagar (Reiniciar Sistema o Cerrar Sesión)
 
 shutdown -h now: apagar el sistema (1).
 
@@ -71,7 +71,7 @@ shutdown -r now: reiniciar (1).
 reboot: reiniciar (2).
 
 
-**### Archivos y Directorios**
+## Archivos y Directorios
 
 cd /home: entrar en el directorio “home”.
 
@@ -144,7 +144,7 @@ iconv -f fromEncoding -t toEncoding inputFile >outputFile: crea una nueva forma 
 find . -maxdepth 1 -name *.jpg -print -exec convert ”{}” -resize 80×60 “thumbs/{}” \;: agrupar ficheros redimensionados en el directorio actual y enviarlos a directorios en vistas de miniaturas (requiere convertir desde ImagemagicK).
 
 
-### **Encontrar archivos**
+## Encontrar archivos
 
 find / -name file1: buscar fichero y directorio a partir de la raíz del sistema.
 
@@ -167,7 +167,7 @@ whereis halt: mostrar la ubicación de un fichero binario, de ayuda o fuente. En
 which halt: mostrar la senda completa (el camino completo) a un binario / ejecutable.
 
 
-**### Montando un sistema de ficheros**
+## Montando un sistema de ficheros
 
 mount /dev/hda2 /mnt/hda2: montar un disco llamado hda2. Verifique primero la existencia del directorio ‘/ mnt/hda2’; si no está, debe crearlo.
 
@@ -176,6 +176,7 @@ umount /dev/hda2: desmontar un disco llamado hda2. Salir primero desde el punto 
 fuser -km /mnt/hda2: forzar el desmontaje cuando el dispositivo está ocupado.
 
 umount -n /mnt/hda2: correr el desmontaje sin leer el fichero /etc/mtab. Útil cuando el fichero es de solo lectura o el disco duro está lleno.
+
 mount /dev/fd0 /mnt/floppy: montar un disco flexible (floppy).
 
 mount /dev/cdrom /mnt/cdrom: montar un cdrom / dvdrom.
@@ -191,7 +192,7 @@ mount -t vfat /dev/hda5 /mnt/hda5: montar un sistema de ficheros FAT32.
 mount /dev/sda1 /mnt/usbdisk: montar un usb pen-drive o una memoria (sin especificar el tipo de sistema de ficheros).
 
 
-**### Espacio de Disco**
+## Espacio de Disco
 
 df -h: mostrar una lista de las particiones montadas.
 
@@ -206,7 +207,7 @@ rpm -q -a –qf ‘%10{SIZE}t%{NAME}n’ | sort -k1,1n: mostrar el espacio usado
 dpkg-query -W -f=’${Installed-Size;10}t${Package}n’ | sort -k1,1n: mostrar el espacio usado por los paquetes instalados, organizados por tamaño (Ubuntu, Debian y otros).
 
 
-**### Usuarios y Grupos**
+## Usuarios y Grupos
 
 groupadd nombre_del_grupo: crear un nuevo grupo.
 
@@ -232,7 +233,7 @@ grpck: chequear la sintaxis correcta y el formato del fichero ‘/etc/group’ y
 newgrp group_name: registra a un nuevo grupo para cambiar el grupo predeterminado de los ficheros creados recientemente.
 
 
-**### Permisos en Ficheros**
+## Permisos en Ficheros
 
 (Usa ”+” para colocar permisos y ”-” para eliminar)
 
@@ -264,7 +265,7 @@ chmod o+t /home/public: colocar un bit STIKY en un directorio. Permite el borrad
 chmod o-t /home/public: desabilitar un bit STIKY en un directorio.
 
 	
-**### Atributos especiales en ficheros **(Usa ”+” para colocar permisos y ”-” para eliminar)
+## Atributos especiales en ficheros (Usa ”+” para colocar permisos y ”-” para eliminar)
 
 
 chattr +a file1: permite escribir abriendo un fichero solamente modo append.
@@ -284,8 +285,7 @@ chattr +u file1: te permite recuperar el contenido de un fichero aún si este es
 lsattr: mostrar atributos especiales.
 
 
-
-**### Archivos y Ficheros comprimidos**
+## Archivos y Ficheros comprimidos
 
 bunzip2 file1.bz2: descomprime in fichero llamado ‘file1.bz2’.
 
@@ -330,7 +330,7 @@ zip -r file1.zip file1 file2 dir1: comprimir, en zip, varios archivos y director
 unzip file1.zip: descomprimir un archivo zip.
 
 
-**### Paquetes RPM** (Red Hat, Fedora y similares)
+## Paquetes RPM (Red Hat, Fedora y similares)
 
 rpm -ivh package.rpm: instalar un paquete rpm.
 
@@ -385,7 +385,7 @@ rpm -ivh /usr/src/redhat/RPMS/`arch`/package.rpm: instalar un paquete construido
 rpmbuild –rebuild package_name.src.rpm: construir un paquete rpm desde una fuente rpm.
 
 
-### **Actualizador de paquetes YUM** (Red Hat, Fedora y similares)
+## Actualizador de paquetes YUM (Red Hat, Fedora y similares)
 
 yum install package_name: descargar e instalar un paquete rpm.
 
@@ -408,7 +408,7 @@ yum clean headers: eliminar todos los ficheros de encabezamiento que el sistema 
 yum clean all: eliminar desde los paquetes caché y ficheros de encabezado.
 
 
-Paquetes Deb (Debian, Ubuntu y derivados)
+## Paquetes Deb (Debian, Ubuntu y derivados)
 
 dpkg -i package.deb: instalar / actualizar un paquete deb.
 
@@ -427,7 +427,7 @@ dpkg –contents package.deb: mostrar lista de ficheros dados por un paquete no 
 dpkg -S /bin/ping: verificar cuál paquete pertenece a un fichero dado.
 
 
-**### Actualizador de paquetes APT** (Debian, Ubuntu y derivados)
+## Actualizador de paquetes APT (Debian, Ubuntu y derivados)
 
 apt-get install package_name: instalar / actualizar un paquete deb.
 
@@ -446,7 +446,7 @@ apt-get clean: limpiar cache desde los paquetes descargados.
 apt-cache search searched-package: retorna lista de paquetes que corresponde a la serie «paquetes buscados».
 
 
-**### Ver el contenido de un fichero**
+## Ver el contenido de un fichero
 
 cat file1: ver los contenidos de un fichero comenzando desde la primera hilera.
 
@@ -463,7 +463,7 @@ tail -2 file1: ver las dos últimas líneas de un fichero.
 tail -f /var/log/messages: ver en tiempo real qué ha sido añadido al fichero.
 
 
-**### Manipulación de texto**
+## Manipulación de texto
 
 cat file1 file2 .. | command <>file1_in.txt_or_file1_out.txt: sintaxis general para la manipulación de texto utilizando PIPE, STDIN y STDOUT.
 
@@ -492,7 +492,7 @@ sed -e ‘1d’ result.txt: elimina la primera línea del fichero ejemplo.txt
 sed -n ‘/stringa1/p’: visualizar solamente las líneas que contienen la palabra “string1”.
 
 
-**### Establecer caracter y conversión de ficheros**
+## Establecer caracter y conversión de ficheros
 
 dos2unix filedos.txt fileunix.txt: convertir un formato de fichero texto desde MSDOS a UNIX.
 
@@ -504,7 +504,7 @@ recode -l | more: mostrar todas las conversiones de formato disponibles.
 
 
 
-**### Análisis del sistema de ficheros**
+## Análisis del sistema de ficheros
 
 badblocks -v /dev/hda1: Chequear los bloques defectuosos en el disco hda1.
 
@@ -525,7 +525,7 @@ fsck.msdos /dev/hda1: reparar / chequear la integridad de un fichero del sistema
 dosfsck /dev/hda1: reparar / chequear la integridad de un fichero del sistema dos en el disco hda1.
 
 
-**### Formatear un sistema de ficheros**
+## Formatear un sistema de ficheros
 
 mkfs /dev/hda1: crear un fichero de sistema tipo Linux en la partición hda1.
 
@@ -540,7 +540,7 @@ fdformat -n /dev/fd0: formatear un disco flooply.
 mkswap /dev/hda3: crear un fichero de sistema swap.
 
 
-**### Trabajo con la SWAP**
+## Trabajo con la SWAP
 
 mkswap /dev/hda3: crear fichero de sistema swap.
 
@@ -549,7 +549,7 @@ swapon /dev/hda3: activando una nueva partición swap.
 swapon /dev/hda2 /dev/hdb3: activar dos particiones swap.
 
 
-**### Salvas (Backup)**
+## Salvas (Backup)
 
 dump -0aj -f /tmp/home0.bak /home: hacer una salva completa del directorio ‘/home’.
 
@@ -586,7 +586,7 @@ dd if=/dev/hda of=/dev/fd0 bs=512 count=1: hacer una copia del MRB (Master Boot 
 dd if=/dev/fd0 of=/dev/hda bs=512 count=1: restaurar la copia del MBR (Master Boot Record) salvada en un floppy.
 
 
-**### CD-ROM**
+## CD-ROM
 
 cdrecord -v gracetime=2 dev=/dev/cdrom -eject blank=fast -force: limpiar o borrar un cd regrabable.
 
@@ -611,7 +611,7 @@ cdrecord –scanbus: escanear bus para identificar el canal scsi.
 dd if=/dev/hdc | md5sum: hacer funcionar un md5sum en un dispositivo, como un CD.
 
 
-**### Trabajo con la RED ( LAN y Wi-Fi)**
+## Trabajo con la RED ( LAN y Wi-Fi)
 
 ifconfig eth0: mostrar la configuración de una tarjeta de red Ethernet.
 
@@ -660,7 +660,7 @@ iwconfig eth1: mostrar la configuración de una tarjeta de red inalámbrica.
 whois www.example.com: buscar en base de datos Whois.
 
 
-**### Redes de Microsoft Windows (SAMBA)**
+## Redes de Microsoft Windows (SAMBA)
 
 nbtscan ip_addr: resolución de nombre de red bios.
 
@@ -669,7 +669,7 @@ nmblookup -A ip_addr: resolución de nombre de red bios.
 smbclient -L ip_addr/hostname: mostrar acciones remotas de un host en windows.
 
 
-**### Tablas IP (CORTAFUEGOS)**
+## Tablas IP (CORTAFUEGOS)
 
 iptables -t filter -L: mostrar todas las cadenas de la tabla de filtro.
 
@@ -694,7 +694,7 @@ iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE: configurar un PAT (Puerto 
 iptables -t nat -A PREROUTING -d 192.168.0.1 -p tcp -m tcp –dport 22 -j DNAT –to-destination 10.0.0.2:22: redireccionar los paquetes diriguidos de un host a otro.
 
 
-**### Monitoreando y depurando**
+## Monitoreando y depurando
 
 top: mostrar las tareas de linux usando la mayoría cpu.
 
@@ -733,7 +733,7 @@ tail /var/log/dmesg: mostrar eventos inherentes al proceso de carga del kernel.
 tail /var/log/messages: mostrar los eventos del sistema.,
 
 
-**### Otros comandos útiles**
+## Otros comandos útiles
 
 apropos …keyword: mostrar una lista de comandos que pertenecen a las palabras claves de un programa; son útiles cuando tú sabes qué hace tu programa, pero de sconoces el nombre del comando.
 
@@ -764,10 +764,10 @@ chsh –list-shells: es un comando adecuado para saber si tienes que hacer remot
 who -a: mostrar quien está registrado, e imprimir hora del último sistema de importación, procesos muertos, procesos de registro de sistema, procesos activos producidos por init, funcionamiento actual y últimos cambios del reloj del sistema.
 
 
-**### COMANDO	EXPLICACIÓN**	
+## COMANDO EXPLICACIÓN
 
 
-**EJEMPLO**
+### EJEMPLO
 locate -i archivo	-i  no distingue entre mayúsculas y minúsculas.
 
 locate -i escuela*nota
