@@ -33,7 +33,7 @@ Ases>
 
 **------------B------------**
 
-**Bitbucket**> como un git
+**Bitbucket**> como un git.
 
 Balanceador de Cargas> 
 
