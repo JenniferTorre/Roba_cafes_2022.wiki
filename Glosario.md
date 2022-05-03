@@ -109,11 +109,11 @@ Owner>
 
 **------------P------------**
 
-Prueba de concepto/prueba conceptual POC/Proof of concept> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
+**Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
 **------------Q------------**
 
-Query> es una petición precisa para obtener información en una base de datos o sistema de información.
+**Query**> es una petición precisa para obtener información en una base de datos o sistema de información.
 
 **------------R------------**
 
