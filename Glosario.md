@@ -89,7 +89,7 @@ ITIL>
 
 **------------L------------**
 
-LSR>informe al cliente de como esta el servicio.
+LSR> Informe al cliente de como esta el servicio.
 
 Legacy "bios"> el proceso de arranque utilizado por el firmware del BIOS.
 
@@ -103,7 +103,7 @@ MTG>
 
 **------------O------------**
 
-OMI>
+OMI> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
 Owner>
 
@@ -113,7 +113,7 @@ Prueba de concepto/prueba conceptual POC/Proof of concept> es una implementació
 
 **------------Q------------**
 
-Query> es una petición precisa para obtener información en una base de datos o sistema de información.
+Query> Es una petición precisa para obtener información en una base de datos o sistema de información.
 
 **------------R------------**
 
