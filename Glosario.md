@@ -95,7 +95,7 @@ Jira>
 
 **------------L------------**
 
-HEAD LSR> Informe al cliente de como esta el servicio.
+**HEAD LSR>** Informe al cliente de como esta el servicio.
 
 **LSR**>informe al cliente de como esta el servicio.
 
@@ -103,7 +103,7 @@ HEAD LSR> Informe al cliente de como esta el servicio.
 
 **------------M------------**
 
-MTG>
+**MTG>**
 
 **------------N------------**
 
@@ -113,12 +113,13 @@ MTG>
 
 OMI> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
-Owner>
+**Owner>**
 
 **------------P------------**
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 **Postgress>** Motor de BBDD como SQL, MySQL, etc.
+
 **------------Q------------**
 
 **HEAD Query>** Es una petición precisa para obtener información en una base de datos o sistema de información.
@@ -134,21 +135,21 @@ Owner>
 
 **SAP**> son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
-Servicios extendidos>
+**Servicios extendidos>**
 
-Sources (cambio)> coveo
+**Sources (cambio)>** coveo
 
-SGCAM>
+**SGCAM>**
 
-ServiceNow>
+**ServiceNow>**
 
 **------------T------------**
 
-TLS 1.2>
+**TLS 1.2>**
 
 **------------U------------**
 
-URL Stage>
+**URL Stage>**
 
 **------------V------------**
 **Versiones LTS>** Versiones estables, mas nivel y mas tiempo de soporte.
@@ -156,7 +157,7 @@ URL Stage>
 
 **------------W------------**
 
-WAF de Akamai>
+**WAF de Akamai>**
  
 **Workaround**> Método temporal o solución alternativa. 
 Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
