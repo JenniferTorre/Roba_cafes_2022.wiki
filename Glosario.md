@@ -46,7 +46,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **CMDB**> Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
-Coveo>
+**Coveo**> Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
 
 **CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar
 
