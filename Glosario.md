@@ -64,7 +64,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 Forzadas en código>
 
-Frontales Web>
+Frontales Web "Front end"> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
 
 F5> 
 
@@ -91,7 +91,7 @@ ITIL>
 
 LSR>informe al cliente de como esta el servicio.
 
-Legacy>
+Legacy "bios"> el proceso de arranque utilizado por el firmware del BIOS.
 
 **------------M------------**
 
