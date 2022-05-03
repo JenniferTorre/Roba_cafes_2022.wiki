@@ -95,11 +95,9 @@ Jira>
 
 **------------L------------**
 
-<<<<<<< HEAD
-LSR> Informe al cliente de como esta el servicio.
+HEAD LSR> Informe al cliente de como esta el servicio.
 =======
 **LSR**>informe al cliente de como esta el servicio.
->>>>>>> b5bbb00574f49d67e5e556449709a506ff8c890e
 
 **Legacy "bios"**> el proceso de arranque utilizado por el firmware del BIOS.
 
