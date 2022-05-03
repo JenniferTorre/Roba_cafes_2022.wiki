@@ -77,11 +77,12 @@ Forzadas en código>
 
 **------------I------------**
 
-IAC>
+IAC> Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
-IOT>
+IOT> Es un framework para la gestión de servicios.
 
-ITIL>
+ITIL> Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
+con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet
 
 **------------J------------**
 
