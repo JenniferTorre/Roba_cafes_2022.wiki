@@ -135,12 +135,12 @@ URL Stage>
 
 **------------V------------**
 
-Vapps
+vApps Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 **------------W------------**
 
 WAF de Akamai>
-
+ 
 Workaround> Método temporal o solución alternativa. 
 Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija
 
