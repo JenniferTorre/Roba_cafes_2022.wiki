@@ -36,7 +36,7 @@ Ases>
 
 Casuistica>
 
-CDN> Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
+**CDN**> Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
 En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
 
 CLOUDFARE>
@@ -136,13 +136,13 @@ URL Stage>
 
 **------------V------------**
 
-vApps> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
+**vApps**> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 **------------W------------**
 
 WAF de Akamai>
  
-Workaround> Método temporal o solución alternativa. 
+**Workaround**> Método temporal o solución alternativa. 
 Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
 ------------X------------
