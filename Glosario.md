@@ -89,6 +89,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
+**Infraestrucutra como servicio (IAAS)>** es la base del cloud computing, proporciona; Servidores y computadoreas  virtuales, Data center virtuales,  Seguridad virtual, Capacidad de almacenamiento, Redes virtuales, ...
+
 ## J
 
 **Jira>**
