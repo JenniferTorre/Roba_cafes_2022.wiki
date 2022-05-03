@@ -36,9 +36,10 @@ Ases>
 
 Casuistica>
 
-CDN>
+CDN> Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
+En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
 
-CLOUDFARE
+CLOUDFARE>
 
 CMDB>
 
