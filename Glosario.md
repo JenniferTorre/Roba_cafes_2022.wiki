@@ -64,24 +64,25 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 Forzadas en código>
 
-Frontales Web "Front end"> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
+**Frontales Web "Front end"**> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
 
-F5> 
+**F5**> El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
 **------------G------------**
 
 **------------H------------**
 
-HPSA> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
+**HPSA**> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
 **------------I------------**
 
-IAC>
+**IAC>** Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
-IOT>
+**IOT>** Es un framework para la gestión de servicios.
 
-ITIL>
+**ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
+con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet
 
 **------------J------------**
 
@@ -89,9 +90,13 @@ ITIL>
 
 **------------L------------**
 
+<<<<<<< HEAD
 LSR> Informe al cliente de como esta el servicio.
+=======
+**LSR**>informe al cliente de como esta el servicio.
+>>>>>>> b5bbb00574f49d67e5e556449709a506ff8c890e
 
-Legacy "bios"> el proceso de arranque utilizado por el firmware del BIOS.
+**Legacy "bios"**> el proceso de arranque utilizado por el firmware del BIOS.
 
 **------------M------------**
 
@@ -109,19 +114,23 @@ Owner>
 
 **------------P------------**
 
-Prueba de concepto/prueba conceptual POC/Proof of concept> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
+**Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
 **------------Q------------**
 
+<<<<<<< HEAD
 Query> Es una petición precisa para obtener información en una base de datos o sistema de información.
+=======
+**Query**> es una petición precisa para obtener información en una base de datos o sistema de información.
+>>>>>>> b5bbb00574f49d67e5e556449709a506ff8c890e
 
 **------------R------------**
 
 **------------S------------**
 
-SCRUM>
+**SCRUM**> es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
-SAP>
+**SAP**> son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
 Servicios extendidos>
 
