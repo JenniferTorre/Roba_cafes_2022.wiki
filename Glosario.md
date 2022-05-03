@@ -153,7 +153,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **ServiceNow>**
 
-**Sotware como servicio (SAAS)>** Donde se utiliza el servicio. Provee aplicaciones para consumidores a través de internet. Características principales; aplicación web, modelo de servicio de mayor uso en general en cloud, consumidor tiene control de su cuenta, proveedor tiene todo el control en el ambiente cloud.
+**Software como servicio (SAAS)>** Donde se utiliza el servicio. Provee aplicaciones para consumidores a través de internet. Características principales; aplicación web, modelo de servicio de mayor uso en general en cloud, consumidor tiene control de su cuenta, proveedor tiene todo el control en el ambiente cloud.
 
 ## T
 
