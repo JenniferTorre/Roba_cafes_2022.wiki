@@ -157,6 +157,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **------------V------------**
 
 **Versiones LTS>** Versiones estables, mas nivel y mas tiempo de soporte.
+
 **vApps**> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 **------------W------------**
