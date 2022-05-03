@@ -33,6 +33,7 @@ Ases>
 
 **------------B------------**
 
+Balanceador de Cargas> 
 
 **------------C------------**
 
@@ -46,7 +47,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **CMDB**> Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
-Coveo>
+**Coveo**> Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
 
 **CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
 
@@ -63,9 +64,9 @@ Coveo>
 
 Forzadas en código>
 
-Frontales Web>
+Frontales Web "Front end"> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
 
-F5>
+F5> 
 
 
 **------------G------------**
@@ -90,7 +91,7 @@ ITIL>
 
 LSR>informe al cliente de como esta el servicio.
 
-Legacy>
+Legacy "bios"> el proceso de arranque utilizado por el firmware del BIOS.
 
 **------------M------------**
 
@@ -108,11 +109,11 @@ Owner>
 
 **------------P------------**
 
-Prueba de concepto/prueba conceptual POC>
+Prueba de concepto/prueba conceptual POC/Proof of concept> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
 **------------Q------------**
 
-Query>
+Query> es una petición precisa para obtener información en una base de datos o sistema de información.
 
 **------------R------------**
 
