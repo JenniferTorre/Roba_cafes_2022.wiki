@@ -116,7 +116,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **OMI>** "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
-**Owner>**
+**Owner** > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
 
 **------------P------------**
 
