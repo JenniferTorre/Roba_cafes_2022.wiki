@@ -119,9 +119,9 @@ Owner>
 
 **------------S------------**
 
-SCRUM>
+**SCRUM**> es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
-SAP>
+**SAP**> son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
 Servicios extendidos>
 
