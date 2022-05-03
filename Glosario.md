@@ -123,8 +123,7 @@ Owner>
 **Postgress>** Motor de BBDD como SQL, MySQL, etc.
 **------------Q------------**
 
-<<<<<<< HEAD
-Query> Es una petición precisa para obtener información en una base de datos o sistema de información.
+**HEAD Query>** Es una petición precisa para obtener información en una base de datos o sistema de información.
 =======
 **Query**> es una petición precisa para obtener información en una base de datos o sistema de información.
 >>>>>>> b5bbb00574f49d67e5e556449709a506ff8c890e
