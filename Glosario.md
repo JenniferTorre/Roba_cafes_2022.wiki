@@ -48,7 +48,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 Coveo>
 
-**CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar
+**CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
 
 
 **------------D------------**
@@ -72,7 +72,7 @@ F5>
 
 **------------H------------**
 
-HPSA>
+HPSA> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
 **------------I------------**
 
