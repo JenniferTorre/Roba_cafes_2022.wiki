@@ -142,7 +142,7 @@ Vapps
 WAF de Akamai>
 
 Workaround> Método temporal o solución alternativa. 
-Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija
+Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
 ------------X------------
 
