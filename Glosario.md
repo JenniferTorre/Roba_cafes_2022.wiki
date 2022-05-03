@@ -4,7 +4,7 @@
 
 [A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) [G](#G) [H](#H) [I](#I) [J](#J) [K](#K) [L](#L) [M](#M) [N](#N) [Ñ](#Ñ) [O](#O) [P](#P) [Q](#Q) [R](#R) [S](#S) [T](#T) [U](#U) [V](#V) [W](#W) [X](#X) [Y](#Y) [Z](#Z)
 
-## ------------A------------
+## A
 
 **AEM>**
 
@@ -34,13 +34,13 @@
 
 **Ases>**
 
-## ------------B------------
+## B
 
 **Bitbucket**> como un git.
 
 **Balanceador de Cargas> **
 
-## ------------C------------**
+## C
 
 **Confluence de telefónica>** Gestor documental (Como una wiki). Almacena documentación.
 
@@ -58,15 +58,15 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **CVE**> Common Vulnerabilities and Exposures
 
-**------------D------------**
+## D
 
 
 
-**------------E------------**
+## E
 
 
 
-**------------F------------**
+## F
 
 **Forzadas en código>**
 
@@ -75,13 +75,13 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **F5**> El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
-**------------G------------**
+## G
 
-**------------H------------**
+## H
 
 **HPSA**> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
-**------------I------------**
+## I
 
 **IAC>** Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
@@ -90,13 +90,13 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
-**------------J------------**
+## J
 
 **Jira>**
 
-**------------K------------**
+## K
 
-**------------L------------**
+## L
 
 **HEAD LSR>** Informe al cliente de como esta el servicio.
 
@@ -104,38 +104,38 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **Legacy "bios"**> el proceso de arranque utilizado por el firmware del BIOS.
 
-**------------M------------**
+## M
 
 **Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
 
 **MTG>**
 
-**------------N------------**
+## N
 
-**------------Ñ------------**
+## Ñ
 
-**------------O------------**
+## O
 
 **OMI>** "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
 **Owner** > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
 
-**------------P------------**
+## P
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
 **Postgress>** Motor de BBDD como SQL, MySQL, etc.
 
-**------------Q------------**
+## Q
 
 **HEAD Query>** Es una petición precisa para obtener información en una base de datos o sistema de información.
 
 **Query**> es una petición precisa para obtener información en una base de datos o sistema de información.
 
 
-**------------R------------**
+## R
 
-**------------S------------**
+## S
 
 **SCRUM**> es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
@@ -149,15 +149,15 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **ServiceNow>**
 
-**------------T------------**
+## T
 
 **TLS 1.2>**
 
-**------------U------------**
+## U
 
 **URL Stage>**
 
-**------------V------------**
+## V
 
 **Versiones LTS>** Versiones estables, mas nivel y mas tiempo de soporte.
 
@@ -167,17 +167,17 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **VPN**>
 
-**------------W------------**
+## W
 
 **WAF de Akamai>**
  
 **Workaround**> Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
-------------X------------
+## X
 
-------------Y------------
+## Y
 
-------------Z------------
+## Z
 
 
 
