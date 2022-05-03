@@ -140,7 +140,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **HEAD SLR>** Informe al cliente de como esta el servicio.
 
-**SLR**>informe al cliente de como esta el servicio.
+**SLR>** Informe al cliente de como esta el servicio.
 
 **Servicios extendidos>**
 
