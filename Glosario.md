@@ -89,7 +89,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
-**Infraestrucutra como servicio (IAAS)>** es la base del cloud computing, proporciona; Servidores y computadoreas  virtuales, Data center virtuales,  Seguridad virtual, Capacidad de almacenamiento, Redes virtuales, ...
+**Infraestructura como servicio (IAAS)>** Donde se establece el servicio . Es la base del cloud computing, proporciona; Servidores y computadoreas  virtuales, Data center virtuales,  Seguridad virtual, Capacidad de almacenamiento, Redes virtuales, ...
 
 ## J
 
@@ -123,6 +123,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
 **POSTGRESS>** Motor de BBDD como SQL, MySQL, etc.
+
+**Plataforma como servicio (PAAS)>** Desarrollas el servicio. Es un servicio que  dan los proveedores en la nube, el cual  permite y da capacidad de desarrollar y ejecutar sus propios programas y aplicaciones en distintos lenguajes. Ejemplos; Heroku.com y AWS Elastic.
 
 ## Q
 
