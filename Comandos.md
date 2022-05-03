@@ -2,7 +2,7 @@
 
 INDICE
 ---------------------------------------------------------------------------------------------------------------------------------------------
-1. Información del sistema
+[1](#1)Información del sistema 
 2. Apagar (Reiniciar Sistema o Cerrar Sesión)
 3. Archivos y Directorios
 4. Encontrar archivos
@@ -35,7 +35,7 @@ INDICE
 
 
 
-## Información del sistema
+## 1. Información del sistema
 
 arch: mostrar la arquitectura de la máquina (1).
 
