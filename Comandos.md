@@ -4,60 +4,59 @@ INDICE
 ---------------------------------------------------------------------------------------------------------------------------------------------
 [1.Información del sistema](##1.) 
 
-Información del sistema
-2. Apagar (Reiniciar Sistema o Cerrar Sesión)
+[2. Apagar (Reiniciar Sistema o Cerrar Sesión)](2.)
 
-3. Archivos y Directorios
+[3. Archivos y Directorios](3.)
 
-4. Encontrar archivos
+[4. Encontrar archivos](4.)
 
-5. Montando un sistema de ficheros
+[5. Montando un sistema de ficheros](5.)
 
-6. Espacio de Disco
+[6. Espacio de Disco](6.)
 
-7. Usuarios y Grupos
+[7. Usuarios y Grupos](7.)
 
-8. Permisos en Ficheros
+[8. Permisos en Ficheros](8.)
 
-9. Atributos especiales en ficheros
+[9. Atributos especiales en ficheros](9.)
 
-10. Archivos y Ficheros comprimidos
+[10. Archivos y Ficheros comprimidos](10.)
 
-11. Paquetes RPM
+[11. Paquetes RPM](11.)
 
-12. Actualizador de paquetes YUM
+[12. Actualizador de paquetes YUM](12.)
 
-13. Paquetes Deb 
+[13. Paquetes Deb](13.)
 
-14. Actualizador de paquetes APT
+[14. Actualizador de paquetes APT](14.)
 
-15. Ver el contenido de un fichero
+[15. Ver el contenido de un fichero](15.)
 
-16. Manipulación de texto
+[16. Manipulación de texto](16.)
 
-17. Establecer caracter y conversión de ficheros
+[17. Establecer caracter y conversión de ficheros](17.)
 
-18. Análisis del sistema de ficheros
+[18. Análisis del sistema de ficheros](18.)
 
-19. Formatear un sistema de ficheros
+[19. Formatear un sistema de ficheros](19.)
 
-20. Trabajo con la SWAP
+[20. Trabajo con la SWAP](20.)
 
-21. Salvas (Backup)
+[21. Salvas (Backup)](21.)
 
-22. CD-ROM
+[22. CD-ROM](22.)
 
-23. Trabajo con la RED
+[23. Trabajo con la RED](23.)
 
-24. Redes de Microsoft Windows
+[24. Redes de Microsoft Windows](24.)
 
-25. Tablas IP (CORTAFUEGOS)
+[25. Tablas IP (CORTAFUEGOS)](25.)
 
-26. Monitoreando y depurando
+[26. Monitoreando y depurando](26.)
 
-27. Otros comandos útiles
+[27. Otros comandos útiles](27.)
 
-28. COMANDO EXPLICACIÓN
+[28. COMANDO EXPLICACIÓN](28.)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
