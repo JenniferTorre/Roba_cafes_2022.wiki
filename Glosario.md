@@ -91,7 +91,7 @@ ITIL>
 
 LSR>informe al cliente de como esta el servicio.
 
-Legacy>
+Legacy "bios"> el proceso de arranque utilizado por el firmware del BIOS.
 
 **------------M------------**
 
