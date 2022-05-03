@@ -3,7 +3,7 @@
 INDICE
 ---------------------------------------------------------------------------------------------------------------------------------------------
 [A](#A) 
-[1.](##1.) 
+[1.](##1.información del sistema) 
 
 Información del sistema
 2. Apagar (Reiniciar Sistema o Cerrar Sesión)
