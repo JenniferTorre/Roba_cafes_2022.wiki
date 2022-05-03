@@ -88,8 +88,6 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
-**Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
-
 **------------J------------**
 
 **Jira>**
@@ -106,6 +104,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **------------M------------**
 
+**Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
+
 **MTG>**
 
 **------------N------------**
@@ -116,11 +116,12 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **OMI>** "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
-**Owner>**
+**Owner** > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
 
 **------------P------------**
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
+
 **Postgress>** Motor de BBDD como SQL, MySQL, etc.
 
 **------------Q------------**
@@ -159,6 +160,10 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Versiones LTS>** Versiones estables, mas nivel y mas tiempo de soporte.
 
 **vApps**> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
+
+**VDI**>
+
+**VPN**>
 
 **------------W------------**
 
