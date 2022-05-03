@@ -106,6 +106,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **------------M------------**
 
+**Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
+
 **MTG>**
 
 **------------N------------**
