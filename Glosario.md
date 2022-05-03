@@ -48,7 +48,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 Coveo>
 
-CRQ>
+**CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar
 
 
 **------------D------------**
