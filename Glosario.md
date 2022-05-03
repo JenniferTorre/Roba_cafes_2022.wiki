@@ -121,6 +121,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **------------P------------**
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
+
 **Postgress>** Motor de BBDD como SQL, MySQL, etc.
 
 **------------Q------------**
