@@ -789,9 +789,12 @@ chsh –list-shells: es un comando adecuado para saber si tienes que hacer remot
 
 who -a: mostrar quien está registrado, e imprimir hora del último sistema de importación, procesos muertos, procesos de registro de sistema, procesos activos producidos por init, funcionamiento actual y últimos cambios del reloj del sistema.
 
+**pg_dump -U** "usuario" : extrae una base de datos PostgreSQL en un archivo de script u otro archivo de almacenamiento.
+
+**keytool** **-import** **-trustcacerts** **-file** " " **-alias** " " **-keystore** " ": utilidad de administración de claves y certificados. Permite a los usuarios administrar sus propios pares de claves pública/privada y los certificados asociados para su uso en la autenticación automática o servicios de autenticación e integridad de datos, utilizando firmas digitales.
+
 
 ## COMANDO EXPLICACIÓN
-
 
 ### EJEMPLO
 locate -i archivo	-i  no distingue entre mayúsculas y minúsculas.
@@ -852,9 +855,6 @@ wget	descarga de archivos	wget enlace de descarga
 
 top	lista de procesos en ejecución	
 
-**pg_dump -U** "usuario" : extrae una base de datos PostgreSQL en un archivo de script u otro archivo de almacenamiento.
-
-**keytool** **-import** **-trustcacerts** **-file** " " **-alias** " " **-keystore** " ": utilidad de administración de claves y certificados. Permite a los usuarios administrar sus propios pares de claves pública/privada y los certificados asociados para su uso en la autenticación automática o servicios de autenticación e integridad de datos, utilizando firmas digitales.
 # # Comandos Windows
 
 
