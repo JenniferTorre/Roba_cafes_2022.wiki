@@ -2,7 +2,7 @@
 
 INDICE
 ---------------------------------------------------------------------------------------------------------------------------------------------
-[1.información del sistema](##1.) 
+[1.Información del sistema](## 1. Información del sistema) 
 
 Información del sistema
 2. Apagar (Reiniciar Sistema o Cerrar Sesión)
@@ -64,7 +64,7 @@ Información del sistema
 
 
 
-## 1. ## Información del sistema
+## 1. Información del sistema
 
 arch: mostrar la arquitectura de la máquina (1).
 
