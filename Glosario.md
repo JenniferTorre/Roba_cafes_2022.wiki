@@ -37,7 +37,7 @@ Balanceador de Cargas>
 
 **------------C------------**
 
-Casuistica>
+**Confluence de telefónica>** Gestor documental (Como una wiki). Almacena documentación.
 
 **CDN**> Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
 En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
@@ -152,7 +152,7 @@ TLS 1.2>
 URL Stage>
 
 **------------V------------**
-
+**Versiones LTS>** Versiones estables, mas nivel y mas tiempo de soporte.
 **vApps**> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 **------------W------------**
