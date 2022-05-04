@@ -1,8 +1,8 @@
-# Linux
-# Windows
+# [LINUX](#Indice-Linux)
+# [WINDOWS](#Indice-Windows)
 
 
-INDICE
+#Indice-Linux
 ---------------------------------------------------------------------------------------------------------------------------------------------
 [1.Información del sistema](#informaci%C3%B3n-del-sistema) 
 
@@ -885,6 +885,7 @@ wget	descarga de archivos	wget enlace de descarga
 
 top	lista de procesos en ejecución	
 
-# # Comandos Windows
+
+# Indice-Windows
 
 
