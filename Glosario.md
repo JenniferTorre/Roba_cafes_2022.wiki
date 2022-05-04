@@ -243,7 +243,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **SCRUM**
 > Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
-**SDM**> simple device managament.
+**SDM**
+> Simple device managament.
 
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
@@ -251,7 +252,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **SLA** 
 > "Service Level Agreement" es como un contrato entre la empresa proveedora de los servicios y el propio cliente donde se define qué ofrece y calidad del servicio prestado. 
-SLAs -> Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
+
+> SLAs -> Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
 
 **Servicios extendidos** >
 
