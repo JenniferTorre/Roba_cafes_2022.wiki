@@ -4,7 +4,7 @@
 
 INDICE-LINUX
 ---------------------------------------------------------------------------------------------------------------------------------------------
-[1.Información del sistema](##Información) 
+[1.Información del sistema](##Informaci%C3%B3n) 
 
 [2.Apagar (Reiniciar Sistema o Cerrar Sesión)](#apagar-reiniciar-sistema-o-cerrar-sesi%C3%B3n)
 
