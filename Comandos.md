@@ -4,7 +4,7 @@ INDICE
 ---------------------------------------------------------------------------------------------------------------------------------------------
 [1.Información del sistema](#Información-del-sistema) 
 
-[2. Apagar (Reiniciar Sistema o Cerrar Sesión)](2.)
+[2.Apagar (Reiniciar Sistema o Cerrar Sesión)](#apagar-reiniciar-sistema-o-cerrar-sesi%C3%B3n)
 
 [3. Archivos y Directorios](3.)
 
