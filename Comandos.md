@@ -1,62 +1,64 @@
-# Comandos Linux 
+# [Linux](INDICE-LINUX)
+# [Windows]()
 
-INDICE
+
+INDICE-LINUX
 ---------------------------------------------------------------------------------------------------------------------------------------------
-[1.Información del sistema](#Información-del-sistema) 
+[1.Información del sistema](##Información) 
 
-[2. Apagar (Reiniciar Sistema o Cerrar Sesión)](2.)
+[2. Apagar (Reiniciar Sistema o Cerrar Sesión)](##Apagar)
 
-[3. Archivos y Directorios](3.)
+[3. Archivos y Directorios](##Archivos)
 
-[4. Encontrar archivos](4.)
+[4. Encontrar archivos](##Encontrar)
 
-[5. Montando un sistema de ficheros](5.)
+[5. Montando un sistema de ficheros](##)
 
-[6. Espacio de Disco](6.)
+[6. Espacio de Disco](##)
 
-[7. Usuarios y Grupos](7.)
+[7. Usuarios y Grupos](##)
 
-[8. Permisos en Ficheros](8.)
+[8. Permisos en Ficheros](##)
 
-[9. Atributos especiales en ficheros](9.)
+[9. Atributos especiales en ficheros](##)
 
-[10. Archivos y Ficheros comprimidos](10.)
+[10. Archivos y Ficheros comprimidos](##)
 
-[11. Paquetes RPM](11.)
+[11. Paquetes RPM](##)
 
-[12. Actualizador de paquetes YUM](12.)
+[12. Actualizador de paquetes YUM](##)
 
-[13. Paquetes Deb](13.)
+[13. Paquetes Deb](##)
 
-[14. Actualizador de paquetes APT](14.)
+[14. Actualizador de paquetes APT](##)
 
-[15. Ver el contenido de un fichero](15.)
+[15. Ver el contenido de un fichero](##)
 
-[16. Manipulación de texto](16.)
+[16. Manipulación de texto](##)
 
-[17. Establecer caracter y conversión de ficheros](17.)
+[17. Establecer caracter y conversión de ficheros](##)
 
-[18. Análisis del sistema de ficheros](18.)
+[18. Análisis del sistema de ficheros](##)
 
-[19. Formatear un sistema de ficheros](19.)
+[19. Formatear un sistema de ficheros](##)
 
-[20. Trabajo con la SWAP](20.)
+[20. Trabajo con la SWAP](##)
 
-[21. Salvas (Backup)](21.)
+[21. Salvas (Backup)](##)
 
-[22. CD-ROM](22.)
+[22. CD-ROM](##)
 
-[23. Trabajo con la RED](23.)
+[23. Trabajo con la RED](##)
 
-[24. Redes de Microsoft Windows](24.)
+[24. Redes de Microsoft Windows](##)
 
-[25. Tablas IP (CORTAFUEGOS)](25.)
+[25. Tablas IP (CORTAFUEGOS)](##)
 
-[26. Monitoreando y depurando](26.)
+[26. Monitoreando y depurando](##)
 
-[27. Otros comandos útiles](27.)
+[27. Otros comandos útiles](##)
 
-[28. COMANDO EXPLICACIÓN](28.)
+[28. COMANDO EXPLICACIÓN](##)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
