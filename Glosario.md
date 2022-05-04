@@ -5,7 +5,8 @@
 ### A
 **------------A------------**
 
-**AEM** >
+**AEM** 
+> "Adobe Experience Manager" es una CMS, que incluye funciones de: Creación de sitios web y aplicaciones, gestión de activos digitales, gestión de contenido generado por los usuarios, y gestión de contenido de campañas de marketing.
 
 
 **Agile**
