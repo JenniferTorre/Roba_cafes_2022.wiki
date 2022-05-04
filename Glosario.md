@@ -7,6 +7,7 @@
 
 **AEM>**
 
+
 **Agile**
 > Metodología para el desarrollo de proyectos que precisan de rapidez y flexibilidad.
 
@@ -24,18 +25,23 @@
      Kubernetes, que está disponible en la nube pública de Microsoft Azure. Una organización puede usar AKS para implementar, escalar y administrar 
      los contenedores de Docker y las aplicaciones basadas en contenedores en un grupo de hosts de contenedores.
 
+
 **AKAMAI**
 > Es una corporación que provee, entre otros servicios, una plataforma de computación distribuida para la entrega de contenidos global de 
             Internet y el reparto de aplicaciones.
+
 
 **Appliance**
 > Un software appliance o dispositivo de software (aplicación informática) es una pila de aplicaciones que contiene el sistema operativo, 
                el software de aplicación y las dependencias necesarias, además de la configuración y los archivos de datos necesarios para el 
                funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
+
 **ARR de Fénix** >
 
+
 **Ases** >
+
 
 
 ### B
@@ -44,7 +50,9 @@
 **Bitbucket**
 > como un git.
 
+
 **Balanceador de Cargas** >
+
 
 
 ### C
@@ -53,50 +61,64 @@
 **Confluence de telefónica** 
 > Gestor documental (Como una wiki). Almacena documentación.
 
+
 **CDN**
 > Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
 En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
 
+
 **CLOUDFlARE**
 > Empresa estadounidense que proporciona una red de entrega de contenido, servicios de seguridad de Internet y servicios de servidores de nombres de dominio distribuidos, localizados entre el visitante y el proveedor de alojamiento del usuario de Cloudflare, y que actúan como proxy inverso para sitios web.
 
+
 **En el contexto en el que hemos visto Cloudflare es como CDN** >
+
 
 **CMDB**
 > Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
+
 **Coveo**
 > Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
+
 
 **CRQ**
 > Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
 
+
 **CVE**
 > Common Vulnerabilities and Exposures
+
 
 
 ### D
 **------------D------------**
 
 
+
 ### E
 **------------E------------**
+
 
 
 ### F
 **------------F------------**
 
-**Forzadas en código>**
+**Forzadas en código** >
+
 
 **Frontales Web "Front end"**
 > es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
+
 
 **F5**
 > El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
+
 ### G
 **------------G------------**
+
 
 
 ### H
@@ -106,18 +128,22 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
 
+
 ### I
 **------------I------------**
 
 **IAC** 
 > Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
+
 **IOT** 
 > Es un framework para la gestión de servicios.
+
 
 **ITIL** 
 > Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
+
 
 
 ### J
@@ -127,8 +153,10 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 > Es un software en línea, para la administración de tareas de un proyecto, el seguimiento de errores e incidencias.
 
 
+
 ### K
 **------------K------------**
+
 
 
 ### L
@@ -137,11 +165,14 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **HEAD LSR** 
 > Informe al cliente de como esta el servicio.
 
+
 **LSR**
 > Informe al cliente de como esta el servicio.
 
+
 **Legacy "bios"**
 > El proceso de arranque utilizado por el firmware del BIOS.
+
 
 
 ### M
@@ -150,15 +181,19 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Metodología ITIL**
 > Está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
 
+
 **MTG** >
+
 
 
 ### N
 **------------N------------**
 
 
+
 ### Ñ
 **------------Ñ------------**
+
 
 
 ### O
@@ -167,8 +202,10 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **OMI** 
 > "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
+
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
+
 
 
 ### P
@@ -177,8 +214,10 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**
 > Es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
+
 **Postgress** 
 > Motor de BBDD como SQL, MySQL, etc.
+
 
 
 ### Q
@@ -187,12 +226,15 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **HEAD Query** 
 > Es una petición precisa para obtener información en una base de datos o sistema de información.
 
+
 **Query**
 > Es una petición precisa para obtener información en una base de datos o sistema de información.
 
 
+
 ### R
 **------------R------------**
+
 
 
 ### S
@@ -201,18 +243,20 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **SCRUM**
 > Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
+
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
+
 **Servicios extendidos** >
 
-**Sources (cambio)** >
 
-**Coveo** >
+**Sources (cambio)** >
 
 **SGCAM** >
 
 **ServiceNow** >
+
 
 
 ### T
@@ -221,10 +265,12 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **TLS 1.2** >
 
 
+
 ### U
 **------------U------------**
 
 **URL Stage** >
+
 
 
 ### V
@@ -233,12 +279,16 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Versiones LTS**
 > Versiones estables, mas nivel y mas tiempo de soporte.
 
+
 **vApps**
 > Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
+
 **VDI** >
 
+
 **VPN** >
+
 
 
 ### W
@@ -246,16 +296,20 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **WAF de Akamai** >
  
+
 **Workaround**
 > Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
+
 
 
 ### X
 **------------X------------**
 
 
+
 ### Y
 **------------Y------------**
+
 
 
 ### Z
