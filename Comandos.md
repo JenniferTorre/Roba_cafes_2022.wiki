@@ -2,7 +2,7 @@
 # [WINDOWS](#Indice-Windows)
 
 
-#Indice-Linux
+# Indice-Linux
 ---------------------------------------------------------------------------------------------------------------------------------------------
 [1.Información del sistema](#informaci%C3%B3n-del-sistema) 
 
