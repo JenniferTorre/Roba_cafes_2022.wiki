@@ -890,10 +890,8 @@ top	lista de procesos en ejecución
 
 
 Para obtener lista de comandos, “Get-Command” seguido de un parámetro específico, con el que se obtendrá información del cmdlet en cuestión. 
-         Por ejemplo, si escribimos en Powershell “Get-Command *-help*”, vamos a ver una serie de comandos que aceptan el parámetro «-help».
-
-         Si le añades, como hemos hecho en el ejemplo, un asterisco a cada lado del parámetro, obtendrás todas las posibles combinaciones que utiliza 
-         el cmdlet Get-Command cuando va acompañado de «-help».
+Por ejemplo, si escribimos en Powershell “Get-Command *-help*”, vamos a ver una serie de comandos que aceptan el parámetro «-help».
+Si le añades, como hemos hecho en el ejemplo, un asterisco a cada lado del parámetro, obtendrás todas las posibles combinaciones que utiliza el cmdlet Get-Command cuando va acompañado de «-help».
 
 «Get-Command -Name <nombre>»: obtenemos un conjunto de comandos que incluyen ese nombre en específico. 
 
