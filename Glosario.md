@@ -1,9 +1,10 @@
 # GLOSARIO
 ## Términos y definiciones
+## A B C D E F G H I J K L M N Ñ O P Q R S T U V W X Y Z
 
-[A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) [G](#G) [H](#H) [I](#I) [J](#J) [K](#K) [L](#L) [M](#M) [N](#N) [Ñ](#Ñ) [O](#O) [P](#P) [Q](#Q) [R](#R) [S](#S) [T](#T) [U](#U) [V](#V) [W](#W) [X](#X) [Y](#Y) [Z](#Z)
+[A](#A) [B](#B)
 
-## A
+### A
 
 **AEM>**
 
@@ -33,13 +34,13 @@
 
 **Ases>**
 
-## B
+### B
 
-**BITBUCKET**> como un git.
+**Bitbucket**> como un git.
 
 **Balanceador de Cargas> **
 
-## C
+**------------C------------**
 
 **Confluence de telefónica>** Gestor documental (Como una wiki). Almacena documentación.
 
@@ -51,36 +52,36 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **CMDB**> Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
-**COVEO**> Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
+**Coveo**> Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
 
 **CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
 
 **CVE**> Common Vulnerabilities and Exposures
 
-## D
+**------------D------------**
 
 
 
-## E
+**------------E------------**
 
 
 
-## F
+**------------F------------**
 
 **Forzadas en código>**
 
-**FRONTALES WEB "FRONT END "**> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
+**Frontales Web "Front end"**> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
 
 **F5**> El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
-## G
+**------------G------------**
 
-## H
+**------------H------------**
 
 **HPSA**> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
-## I
+**------------I------------**
 
 **IAC>** Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
@@ -89,63 +90,56 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
-**Infraestructura como servicio (IAAS)>** Donde se establece el servicio . Es la base del cloud computing, proporciona; Servidores y computadoreas  virtuales, Data center virtuales,  Seguridad virtual, Capacidad de almacenamiento, Redes virtuales, ...
+**------------J------------**
 
-## J
+**Jira>** > Es un software en línea, para la administración de tareas de un proyecto, el seguimiento de errores e incidencias.
 
-**Jira>**
+**------------K------------**
 
-## K
+**------------L------------**
 
-## L
+**HEAD LSR>** Informe al cliente de como esta el servicio.
 
+**LSR**>informe al cliente de como esta el servicio.
 
-**LEGACY "BIOS"**> el proceso de arranque utilizado por el firmware del BIOS.
+**Legacy "bios"**> el proceso de arranque utilizado por el firmware del BIOS.
 
-## M
+**------------M------------**
 
-**METODOLOGÍA ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
+**Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
 
 **MTG>**
 
-## N
+**------------N------------**
 
-**NSX**>
+**------------Ñ------------**
 
-## Ñ
-
-## O
+**------------O------------**
 
 **OMI>** "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
-**OWNER** > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
+**Owner** > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
 
-## P
+**------------P------------**
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
-**POSTGRESS>** Motor de BBDD como SQL, MySQL, etc.
+**Postgress>** Motor de BBDD como SQL, MySQL, etc.
 
-**Plataforma como servicio (PAAS)>** Desarrollas el servicio. Es un servicio que  dan los proveedores en la nube, el cual  permite y da capacidad de desarrollar y ejecutar sus propios programas y aplicaciones en distintos lenguajes. Ejemplos; Heroku.com y AWS Elastic.
-
-## Q
+**------------Q------------**
 
 **HEAD Query>** Es una petición precisa para obtener información en una base de datos o sistema de información.
 
-**QUERY**> es una petición precisa para obtener información en una base de datos o sistema de información.
+**Query**> es una petición precisa para obtener información en una base de datos o sistema de información.
 
 
-## R
+**------------R------------**
 
-## S
+**------------S------------**
 
 **SCRUM**> es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
 **SAP**> son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
-
-**HEAD SLR>** Informe al cliente de como esta el servicio.
-
-**SLR>** Informe al cliente de como esta el servicio.
 
 **Servicios extendidos>**
 
@@ -155,40 +149,36 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **ServiceNow>**
 
-**Software como servicio (SAAS)>** Donde se utiliza el servicio. Provee aplicaciones para consumidores a través de internet. Características principales; aplicación web, modelo de servicio de mayor uso en general en cloud, consumidor tiene control de su cuenta, proveedor tiene todo el control en el ambiente cloud.
-
-## T
+**------------T------------**
 
 **TLS 1.2>**
 
-## U
+**------------U------------**
 
 **URL Stage>**
 
-## V
+**------------V------------**
 
 **Versiones LTS>** Versiones estables, mas nivel y mas tiempo de soporte.
 
 **vApps**> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
-**VDI**>
+**VDI** >
 
 **VPN**>
 
-## W
+**------------W------------**
 
 **WAF de Akamai>**
  
 **Workaround**> Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
-## X
+------------X------------
 
-## Y
+------------Y------------
 
-## Z
-
-
+------------Z------------
 
 
 
-[Volver Arriba ^](#Glosario)
+
