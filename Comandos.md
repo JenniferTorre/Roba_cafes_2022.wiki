@@ -8,7 +8,7 @@ INDICE
 
 [2.Apagar (Reiniciar Sistema o Cerrar Sesión)](#apagar-reiniciar-sistema-o-cerrar-sesi%C3%B3n)
 
-[3. Archivos y Directorios](##Archivos)
+[3.Archivos y Directorios](#archivos-y-directorios)
 
 [4. Encontrar archivos](##Encontrar)
 
