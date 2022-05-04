@@ -2,7 +2,7 @@
 # [WINDOWS](#Indice-Windows)
 
 
-# Indice-Linux
+# Índice-Linux
 ---------------------------------------------------------------------------------------------------------------------------------------------
 [1.Información del sistema](#informaci%C3%B3n-del-sistema) 
 
@@ -886,12 +886,8 @@ wget	descarga de archivos	wget enlace de descarga
 top	lista de procesos en ejecución	
 
 
-<<<<<<< HEAD
-# Indice-Windows
-=======
-# # Comandos Windows
->>>>>>> d878ab8cf0e7536f33f00030cf4a0bf720768e5a
 
+# Indice-Windows
 
 Para obtener lista de comandos, “Get-Command” seguido de un parámetro específico, con el que se obtendrá información del cmdlet en cuestión. 
 Por ejemplo, si escribimos en Powershell “Get-Command *-help*”, vamos a ver una serie de comandos que aceptan el parámetro «-help».
