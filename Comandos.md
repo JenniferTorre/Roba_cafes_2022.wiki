@@ -6,7 +6,11 @@ INDICE-LINUX
 ---------------------------------------------------------------------------------------------------------------------------------------------
 [1.Información del sistema](##Información) 
 
+<<<<<<< HEAD
 [2. Apagar (Reiniciar Sistema o Cerrar Sesión)](##Apagar)
+=======
+[2.Apagar (Reiniciar Sistema o Cerrar Sesión)](#apagar-reiniciar-sistema-o-cerrar-sesi%C3%B3n)
+>>>>>>> ceabbfe0ed801f378aaada036cca1cb558ed5ae3
 
 [3. Archivos y Directorios](##Archivos)
 
