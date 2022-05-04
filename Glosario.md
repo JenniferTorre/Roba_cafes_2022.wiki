@@ -19,48 +19,60 @@
           tenga la empresa.
 
 
-**AKS**> Siglas para Azure Kubernetes Service es un servicio administrado de orquestación de contenedores, basado en el sistema de código abierto 
+**AKS**
+> Siglas para Azure Kubernetes Service es un servicio administrado de orquestación de contenedores, basado en el sistema de código abierto 
      Kubernetes, que está disponible en la nube pública de Microsoft Azure. Una organización puede usar AKS para implementar, escalar y administrar 
      los contenedores de Docker y las aplicaciones basadas en contenedores en un grupo de hosts de contenedores.
 
-**AKAMAI**> Es una corporación que provee, entre otros servicios, una plataforma de computación distribuida para la entrega de contenidos global de 
+**AKAMAI**
+> Es una corporación que provee, entre otros servicios, una plataforma de computación distribuida para la entrega de contenidos global de 
             Internet y el reparto de aplicaciones.
 
-**Appliance**> Un software appliance o dispositivo de software (aplicación informática) es una pila de aplicaciones que contiene el sistema operativo, 
+**Appliance**
+> Un software appliance o dispositivo de software (aplicación informática) es una pila de aplicaciones que contiene el sistema operativo, 
                el software de aplicación y las dependencias necesarias, además de la configuración y los archivos de datos necesarios para el 
                funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
-**ARR de Fénix**>
+**ARR de Fénix** >
 
-**Ases>**
+**Ases** >
 
 
 ### B
 **------------B------------**
 
-**Bitbucket**> como un git.
+**Bitbucket**
+> como un git.
 
-**Balanceador de Cargas> **
+**Balanceador de Cargas** >
 
 
 ### C
 **------------C------------**
 
-**Confluence de telefónica>** Gestor documental (Como una wiki). Almacena documentación.
+**Confluence de telefónica** 
+> Gestor documental (Como una wiki). Almacena documentación.
 
-**CDN**> Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
+**CDN**
+> Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
 En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
 
-**CLOUDFlARE**> Empresa estadounidense que proporciona una red de entrega de contenido, servicios de seguridad de Internet y servicios de servidores de nombres de dominio distribuidos, localizados entre el visitante y el proveedor de alojamiento del usuario de Cloudflare, y que actúan como proxy inverso para sitios web.
-**En el contexto en el que hemos visto Cloudflare es como CDN**
+**CLOUDFlARE**
+> Empresa estadounidense que proporciona una red de entrega de contenido, servicios de seguridad de Internet y servicios de servidores de nombres de dominio distribuidos, localizados entre el visitante y el proveedor de alojamiento del usuario de Cloudflare, y que actúan como proxy inverso para sitios web.
 
-**CMDB**> Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
+**En el contexto en el que hemos visto Cloudflare es como CDN** >
 
-**Coveo**> Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
+**CMDB**
+> Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
-**CRQ**> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
+**Coveo**
+> Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
 
-**CVE**> Common Vulnerabilities and Exposures
+**CRQ**
+> Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
+
+**CVE**
+> Common Vulnerabilities and Exposures
 
 
 ### D
@@ -76,9 +88,11 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **Forzadas en código>**
 
-**Frontales Web "Front end"**> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
+**Frontales Web "Front end"**
+> es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
 
-**F5**> El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
+**F5**
+> El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
 ### G
@@ -88,24 +102,29 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 ### H
 **------------H------------**
 
-**HPSA**> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
+**HPSA**
+> "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
 
 ### I
 **------------I------------**
 
-**IAC>** Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
+**IAC** 
+> Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
-**IOT>** Es un framework para la gestión de servicios.
+**IOT** 
+> Es un framework para la gestión de servicios.
 
-**ITIL>** Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
+**ITIL** 
+> Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
 
 ### J
 **------------J------------**
 
-**Jira>** > Es un software en línea, para la administración de tareas de un proyecto, el seguimiento de errores e incidencias.
+**Jira** 
+> Es un software en línea, para la administración de tareas de un proyecto, el seguimiento de errores e incidencias.
 
 
 ### K
@@ -115,19 +134,23 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### L
 **------------L------------**
 
-**HEAD LSR>** Informe al cliente de como esta el servicio.
+**HEAD LSR** 
+> Informe al cliente de como esta el servicio.
 
-**LSR**>informe al cliente de como esta el servicio.
+**LSR**
+> Informe al cliente de como esta el servicio.
 
-**Legacy "bios"**> el proceso de arranque utilizado por el firmware del BIOS.
+**Legacy "bios"**
+> El proceso de arranque utilizado por el firmware del BIOS.
 
 
 ### M
 **------------M------------**
 
-**Metodología ITIL**> está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
+**Metodología ITIL**
+> Está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
 
-**MTG>**
+**MTG** >
 
 
 ### N
@@ -141,25 +164,31 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### O
 **------------O------------**
 
-**OMI>** "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
+**OMI** 
+> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
-**Owner** > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
+**Owner** 
+> Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
 
 
 ### P
 **------------P------------**
 
-**Prueba de concepto/prueba conceptual POC/Proof of concept**> es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
+**Prueba de concepto/prueba conceptual POC/Proof of concept**
+> Es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
-**Postgress>** Motor de BBDD como SQL, MySQL, etc.
+**Postgress** 
+> Motor de BBDD como SQL, MySQL, etc.
 
 
 ### Q
 **------------Q------------**
 
-**HEAD Query>** Es una petición precisa para obtener información en una base de datos o sistema de información.
+**HEAD Query** 
+> Es una petición precisa para obtener información en una base de datos o sistema de información.
 
-**Query**> es una petición precisa para obtener información en una base de datos o sistema de información.
+**Query**
+> Es una petición precisa para obtener información en una base de datos o sistema de información.
 
 
 ### R
@@ -169,49 +198,56 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### S
 **------------S------------**
 
-**SCRUM**> es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
+**SCRUM**
+> Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
-**SAP**> son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
+**SAP**
+> Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
-**Servicios extendidos>**
+**Servicios extendidos** >
 
-**Sources (cambio)>** coveo
+**Sources (cambio)** >
 
-**SGCAM>**
+**Coveo** >
 
-**ServiceNow>**
+**SGCAM** >
+
+**ServiceNow** >
 
 
 ### T
 **------------T------------**
 
-**TLS 1.2>**
+**TLS 1.2** >
 
 
 ### U
 **------------U------------**
 
-**URL Stage>**
+**URL Stage** >
 
 
 ### V
 **------------V------------**
 
-**Versiones LTS>** Versiones estables, mas nivel y mas tiempo de soporte.
+**Versiones LTS**
+> Versiones estables, mas nivel y mas tiempo de soporte.
 
-**vApps**> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
+**vApps**
+> Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 **VDI** >
 
-**VPN**>
+**VPN** >
 
 
 ### W
 **------------W------------**
 
-**WAF de Akamai>**
+**WAF de Akamai** >
  
-**Workaround**> Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
+**Workaround**
+> Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
 
 ### X
