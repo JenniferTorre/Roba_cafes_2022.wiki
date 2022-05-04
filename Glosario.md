@@ -248,6 +248,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
 
+**SLA** 
+> "Service Level Agreement" es como un contrato entre la empresa proveedora de los servicios y el propio cliente donde se define qué ofrece y calidad del servicio prestado.
+
 **Servicios extendidos** >
 
 
@@ -264,6 +267,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **TLS 1.2** >
 
+
+**Tridion** >
 
 
 ### U
