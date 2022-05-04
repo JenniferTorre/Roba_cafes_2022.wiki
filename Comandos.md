@@ -4,9 +4,9 @@
 
 # Índice-Linux
 ---------------------------------------------------------------------------------------------------------------------------------------------
-[1.Información del sistema](#informaci%C3%B3n-del-sistema) 
+[1.Información del sistema](#información-del-sistema) 
 
-[2.Apagar (Reiniciar Sistema o Cerrar Sesión)](#apagar-reiniciar-sistema-o-cerrar-sesi%C3%B3n)
+[2.Apagar (Reiniciar Sistema o Cerrar Sesión)](#apagar-reiniciar-sistema-o-cerrar-sesión)
 
 [3.Archivos y Directorios](#archivos-y-directorios)
 
@@ -34,7 +34,7 @@
 
 [15.Ver el contenido de un fichero](#ver-el-contenido-de-un-fichero)
 
-[16.Manipulación de texto](#manipulaci%C3%B3n-de-texto)
+[16.Manipulación de texto](#manipulación-de-texto)
 
 [17.Establecer caracter y conversión de ficheros](#establecer-caracter-y-conversi%C3%B3n-de-ficheros)
 
@@ -56,9 +56,9 @@
 
 [26.Monitoreando y depurando](#monitoreando-y-depurando)
 
-[27.Otros comandos útiles](#otros-comandos-%C3%BAtiles)
+[27.Otros comandos útiles](#otros-comandos-útiles)
 
-[28.COMANDO EXPLICACIÓN](#comando-explicaci%C3%93n)
+[28.COMANDO EXPLICACIÓN](#comando-explicación)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
