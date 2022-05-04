@@ -251,7 +251,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **SLA** 
 > "Service Level Agreement" es como un contrato entre la empresa proveedora de los servicios y el propio cliente donde se define qué ofrece y calidad del servicio prestado. 
-   **SLAs:** Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
+SLAs -> Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
 
 **Servicios extendidos** >
 
