@@ -10,55 +10,55 @@
 
 [3.Archivos y Directorios](#archivos-y-directorios)
 
-[4. Encontrar archivos](##Encontrar)
+[4.Encontrar archivos](#encontrar-archivos)
 
-[5. Montando un sistema de ficheros](##)
+[5.Montando un sistema de ficheros](#montando-un-sistema-de-ficheros)
 
-[6. Espacio de Disco](##)
+[6.Espacio de Disco](#espacio-de-disco)
 
-[7. Usuarios y Grupos](##)
+[7.Usuarios y Grupos](#usuarios-y-grupos)
 
-[8. Permisos en Ficheros](##)
+[8.Permisos en Ficheros](#permisos-en-ficheros)
 
-[9. Atributos especiales en ficheros](##)
+[9.Atributos especiales en ficheros](#atributos-especiales-en-ficheros-usa--para-colocar-permisos-y---para-eliminar)
 
-[10. Archivos y Ficheros comprimidos](##)
+[10.Archivos y Ficheros comprimidos](#archivos-y-ficheros-comprimidos)
 
-[11. Paquetes RPM](##)
+[11.Paquetes RPM](#paquetes-rpm-red-hat-fedora-y-similares)
 
-[12. Actualizador de paquetes YUM](##)
+[12.Actualizador de paquetes YUM](#actualizador-de-paquetes-yum-red-hat-fedora-y-similares)
 
-[13. Paquetes Deb](##)
+[13.Paquetes Deb](#paquetes-deb-debian-ubuntu-y-derivados)
 
-[14. Actualizador de paquetes APT](##)
+[14.Actualizador de paquetes APT](#actualizador-de-paquetes-apt-debian-ubuntu-y-derivados)
 
-[15. Ver el contenido de un fichero](##)
+[15.Ver el contenido de un fichero](#ver-el-contenido-de-un-fichero)
 
-[16. Manipulación de texto](##)
+[16.Manipulación de texto](#manipulaci%C3%B3n-de-texto)
 
-[17. Establecer caracter y conversión de ficheros](##)
+[17.Establecer caracter y conversión de ficheros](#establecer-caracter-y-conversi%C3%B3n-de-ficheros)
 
-[18. Análisis del sistema de ficheros](##)
+[18.Análisis del sistema de ficheros](#an%C3%A1lisis-del-sistema-de-ficheros)
 
-[19. Formatear un sistema de ficheros](##)
+[19.Formatear un sistema de ficheros](#formatear-un-sistema-de-ficheros)
 
-[20. Trabajo con la SWAP](##)
+[20.Trabajo con la SWAP](#trabajo-con-la-swap)
 
-[21. Salvas (Backup)](##)
+[21.Salvas (Backup)](#salvas-backup)
 
-[22. CD-ROM](##)
+[22.CD-ROM](#cd-rom)
 
-[23. Trabajo con la RED](##)
+[23.Trabajo con la RED](#trabajo-con-la-red-lany-wi-fi)
 
-[24. Redes de Microsoft Windows](##)
+[24.Redes de Microsoft Windows](#redes-de-microsoft-windows-samba)
 
-[25. Tablas IP (CORTAFUEGOS)](##)
+[25.Tablas IP (CORTAFUEGOS)](#tablas-ip-cortafuegos)
 
-[26. Monitoreando y depurando](##)
+[26.Monitoreando y depurando](#monitoreando-y-depurando)
 
-[27. Otros comandos útiles](##)
+[27.Otros comandos útiles](#otros-comandos-%C3%BAtiles)
 
-[28. COMANDO EXPLICACIÓN](##)
+[28.COMANDO EXPLICACIÓN](#comando-explicaci%C3%93n)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
