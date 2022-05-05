@@ -53,6 +53,8 @@
 
 **Balanceador de Cargas** >
 
+**Bastionado de servidor**
+>Proceso mediante el cual se implantan las medidas técnicas y organizativas necesarias para reducir las vulnerabilidades del servidor.
 
 
 ### C
@@ -177,6 +179,12 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### K
 **------------K------------**
 
+**Kanban**
+>Herramienta para asignación y gestión de tareas.
+
+**KeyStore**
+>Herramienta para el almacenamiento de certificados.
+
 **KPI**
 > "Key Performance Indicator" son todas las variables, factores y unidades de medida para generar una estrategia de marketing.
 
@@ -211,6 +219,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### N
 **------------N------------**
 
+**NRF**
+>Solicitudes para ver flujos de conectividad.
 
 
 ### Ñ
@@ -245,7 +255,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Postgress** 
 > Motor de BBDD como SQL, MySQL, etc.
 
-
+**PureStorage**
+>Herramienta de administración de almacenamiento.
 
 ### Q
 **------------Q------------**
@@ -293,7 +304,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **SGCAM** >
 
-**ServiceNow** >
+**ServiceNow**
+>Herramienta de ticketing.
 
 **SaaS**
 > "Software as a Service" -> Software como servicio. En este servicio el usuario no tiene acceso al software instalado, ni a su configuración, (en el IaaS sí no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
@@ -360,6 +372,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### Z
 **------------Z------------**
 
+**Zypper**
+> Es un comando de SUSE que hace la misma función que apt en Ubuntu.
 
 
 
