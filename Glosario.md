@@ -43,7 +43,6 @@
 **Ases** >
 
 
-
 ### B
 **------------B------------**
 
@@ -89,12 +88,19 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **CVE**
 > Common Vulnerabilities and Exposures
 
+**CHG** 
+>
+-Change Management
+-Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
+**CI** > 
+-Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
 
 ### D
 **------------D------------**
 
-
+**DMZ**
+> Zona desmilitarizada
 
 ### E
 **------------E------------**
@@ -131,6 +137,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 ### I
 **------------I------------**
+
+**IaaS**
+>La infraestructura como servicio, tambien conocida como servicios de infraestructura en la nube, es un tipo de cloud computing que ofrece la infraestructura de TI a los usuarios finales a través de internet. Por lo general, se la asocia con la informática sin servidor.
 
 **IAC** 
 > Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
