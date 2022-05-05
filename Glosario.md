@@ -137,7 +137,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > "Infraestructure as Code". Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
 **IaaS**
-> "Infraestructure as a Service" -> Infraestructura como servicio.
+> "Infraestructure as a Service" -> Infraestructura como servicio. En este servicio el usuario tiene acceso al software instalado y su configuración, (en el SaaS no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
 
 **IIS**>
 
@@ -219,7 +219,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **------------P------------**
 
 **PaaS**
-> "Plataform as a Service" -> Plataforma como servicio.
+> "Plataform as a Service" -> Plataforma como servicio. En este servicio sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar, (en el IaaS el usuario tiene acceso al software instalado y su configuración, y en el SaaS no tiene). 
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**
 > Es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
@@ -253,8 +253,6 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
-**SaaS**>
-
 **SCRUM**
 > Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
@@ -277,7 +275,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **ServiceNow** >
 
 **SaaS**
-> "Software as a Service" -> Software como servicio.
+> "Software as a Service" -> Software como servicio. En este servicio el usuario no tiene acceso al software instalado, ni a su configuración, (en el IaaS sí no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
 
 
 
