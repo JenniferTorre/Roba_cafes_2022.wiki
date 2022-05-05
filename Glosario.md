@@ -90,25 +90,22 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Common Vulnerabilities and Exposures
 
 **CHG** 
->
--Change Management
--Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
+> Change Management
+> Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
-**CI** > 
--Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
+**CI** 
+> Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
 
 ### D
 **------------D------------**
 
-<<<<<<< HEAD
 **DMZ**
 > Zona desmilitarizada
-=======
+
 **DEVOPS**
 > es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
 
->>>>>>> 32ea14929bfef6fdc867fc6cffe69c6282526d2c
 
 ### E
 **------------E------------**
@@ -147,7 +144,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **------------I------------**
 
 **IaaS**
->La infraestructura como servicio, tambien conocida como servicios de infraestructura en la nube, es un tipo de cloud computing que ofrece la infraestructura de TI a los usuarios finales a través de internet. Por lo general, se la asocia con la informática sin servidor.
+> La infraestructura como servicio, tambien conocida como servicios de infraestructura en la nube, es un tipo de cloud computing que ofrece la infraestructura de TI a los usuarios finales a través de internet. Por lo general, se la asocia con la informática sin servidor.
 
 **IAC** 
 > "Infraestructure as Code". Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
@@ -273,10 +270,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
-<<<<<<< HEAD
 **SNX**
-=======
+
+
 **SCRUM**
+
 > Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
 **SDM**
@@ -287,7 +285,6 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **SLAs** 
 > Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
->>>>>>> 32ea14929bfef6fdc867fc6cffe69c6282526d2c
 
 **Servicios extendidos** >
 
