@@ -95,6 +95,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 ### D
 **------------D------------**
 
+**DEVOPS**
+> es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
+
 
 
 ### E
