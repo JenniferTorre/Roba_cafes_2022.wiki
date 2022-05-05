@@ -189,7 +189,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **MTG** >
 
-**MIDDLEWARE**> software que brinda servicios y funciones comunes a las aplicaciones, además de lo que ofrece el sistema operativo. Generalmente, se encarga de la gestión de los datos, los servicios de aplicaciones, la mensajería, la autenticación y la gestión de las API.
+**MIDDLEWARE**
+> Software que brinda servicios y funciones comunes a las aplicaciones, además de lo que ofrece el sistema operativo. Generalmente, se encarga de la gestión de los datos, los servicios de aplicaciones, la mensajería, la autenticación y la gestión de las API.
 
 ### N
 **------------N------------**
