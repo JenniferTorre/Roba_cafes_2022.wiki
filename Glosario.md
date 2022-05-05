@@ -1,11 +1,12 @@
 # GLOSARIO
 ## Términos y definiciones
-## [A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) [G](#G) [H](#H) [I](#I) [J](#J) [K](#K) [L](#L) [M](#M) [N](#N) [Ñ](#Ñ) [O](#O) [P](#P) [Q](#Q) [R](#R) [S](#S) [T](#T) [U](#U) [V](#V) [W](#W) [X](#X) [Y](#Y) [Z](#Z)
+[A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) [G](#G) [H](#H) [I](#I) [J](#J) [K](#K) [L](#L) [M](#M) [N](#N) [Ñ](#Ñ) [O](#O) [P](#P) [Q](#Q) [R](#R) [S](#S) [T](#T) [U](#U) [V](#V) [W](#W) [X](#X) [Y](#Y) [Z](#Z)
 
 ### A
 **------------A------------**
 
-**AEM** >
+**AEM** 
+> "Adobe Experience Manager" es una CMS, que incluye funciones de: Creación de sitios web y aplicaciones, gestión de activos digitales, gestión de contenido generado por los usuarios, y gestión de contenido de campañas de marketing.
 
 
 **Agile**
@@ -99,8 +100,15 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 ### D
 **------------D------------**
 
+<<<<<<< HEAD
 **DMZ**
 > Zona desmilitarizada
+=======
+**DEVOPS**
+> es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
+
+
+>>>>>>> 32ea14929bfef6fdc867fc6cffe69c6282526d2c
 
 ### E
 **------------E------------**
@@ -118,6 +126,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 
 **F5**
+
 > El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
@@ -142,8 +151,14 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 >La infraestructura como servicio, tambien conocida como servicios de infraestructura en la nube, es un tipo de cloud computing que ofrece la infraestructura de TI a los usuarios finales a través de internet. Por lo general, se la asocia con la informática sin servidor.
 
 **IAC** 
-> Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
+> "Infraestructure as Code". Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
+**IaaS**
+> "Infraestructure as a Service" -> Infraestructura como servicio. En este servicio el usuario tiene acceso al software instalado y su configuración, (en el SaaS no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
+
+![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
+
+**IIS**>
 
 **IOT** 
 > Es un framework para la gestión de servicios.
@@ -166,7 +181,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### K
 **------------K------------**
 
-
+**KPI**
+> "Key Performance Indicator" son todas las variables, factores y unidades de medida para generar una estrategia de marketing.
 
 ### L
 **------------L------------**
@@ -193,7 +209,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **MTG** >
 
-
+**MIDDLEWARE**
+> Software que brinda servicios y funciones comunes a las aplicaciones, además de lo que ofrece el sistema operativo. Generalmente, se encarga de la gestión de los datos, los servicios de aplicaciones, la mensajería, la autenticación y la gestión de las API.
 
 ### N
 **------------N------------**
@@ -219,6 +236,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 ### P
 **------------P------------**
+
+**PaaS**
+> "Plataform as a Service" -> Plataforma como servicio. En este servicio sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar, (en el IaaS el usuario tiene acceso al software instalado y su configuración, y en el SaaS no tiene). 
+
+![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**
 > Es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
@@ -249,14 +271,24 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### S
 **------------S------------**
 
-**SCRUM**
-> Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
-
-
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
+<<<<<<< HEAD
 **SNX**
+=======
+**SCRUM**
+> Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
+
+**SDM**
+> Simple device managament.
+
+**SLA** 
+> "Service Level Agreement" es como un contrato entre la empresa proveedora de los servicios y el propio cliente donde se define qué ofrece y calidad del servicio prestado. 
+
+**SLAs** 
+> Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
+>>>>>>> 32ea14929bfef6fdc867fc6cffe69c6282526d2c
 
 **Servicios extendidos** >
 
@@ -267,6 +299,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **ServiceNow** >
 
+**SaaS**
+> "Software as a Service" -> Software como servicio. En este servicio el usuario no tiene acceso al software instalado, ni a su configuración, (en el IaaS sí no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
+
+![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
+
 
 
 ### T
@@ -274,6 +311,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **TLS 1.2** >
 
+
+**Tridion** >
 
 
 ### U
@@ -287,7 +326,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **------------V------------**
 
 **Versiones LTS**
-> Versiones estables, mas nivel y mas tiempo de soporte.
+> Versiones estables, más nivel y más tiempo de soporte.
 
 
 **vApps**
