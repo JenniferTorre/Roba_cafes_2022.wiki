@@ -158,7 +158,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### K
 **------------K------------**
 
-**KPI**> key performance indicator
+**KPI**
+> "Key Performance Indicator" son todas las variables, factores y unidades de medida para generar una estrategia de marketing.
 
 ### L
 **------------L------------**
