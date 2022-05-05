@@ -305,7 +305,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **------------V------------**
 
 **Versiones LTS**
-> Versiones estables, mas nivel y mas tiempo de soporte.
+> Versiones estables, más nivel y más tiempo de soporte.
 
 
 **vApps**
