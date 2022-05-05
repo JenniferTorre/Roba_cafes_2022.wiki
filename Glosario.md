@@ -126,7 +126,6 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 
 **F5**
-
 > El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
