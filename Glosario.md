@@ -139,6 +139,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **IaaS**
 > "Infraestructure as a Service" -> Infraestructura como servicio. En este servicio el usuario tiene acceso al software instalado y su configuración, (en el SaaS no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
 
+![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
+
 **IIS**>
 
 **IOT** 
@@ -221,6 +223,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **PaaS**
 > "Plataform as a Service" -> Plataforma como servicio. En este servicio sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar, (en el IaaS el usuario tiene acceso al software instalado y su configuración, y en el SaaS no tiene). 
 
+![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
+
 **Prueba de concepto/prueba conceptual POC/Proof of concept**
 > Es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
 
@@ -276,6 +280,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **SaaS**
 > "Software as a Service" -> Software como servicio. En este servicio el usuario no tiene acceso al software instalado, ni a su configuración, (en el IaaS sí no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
+
+![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
 
 
 
