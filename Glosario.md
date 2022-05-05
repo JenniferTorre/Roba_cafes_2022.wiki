@@ -134,9 +134,10 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **------------I------------**
 
 **IAC** 
-> Infraestructure as code. Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
+> "Infraestructure as Code". Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
 
-**IaaS**>
+**IaaS**
+> "Infraestructure as a Service" -> Infraestructura como servicio.
 
 **IIS**>
 
@@ -216,7 +217,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### P
 **------------P------------**
 
-**PaaS**>
+**PaaS**
+> "Plataform as a Service" -> Plataforma como servicio.
 
 **Prueba de concepto/prueba conceptual POC/Proof of concept**
 > Es una implementación, a menudo resumida o incompleta, de un método o de una idea, realizada con el propósito de verificar que el concepto o teoría en cuestión es susceptible de ser explotada de una manera útil.
@@ -270,6 +272,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **SGCAM** >
 
 **ServiceNow** >
+
+**SaaS**
+> "Software as a Service" -> Software como servicio.
 
 
 
