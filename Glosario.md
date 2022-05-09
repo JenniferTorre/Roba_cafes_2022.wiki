@@ -52,7 +52,8 @@
 > Como un git.
 
 
-**Balanceador de Cargas** >
+**Balanceador de Cargas** 
+> herramienta, la cual direcciona a un cliente al servidor web que se encuentre con mayor disponibilidad entre los que cuentan con el mismo contenido.
 
 **Bastionado de servidor**
 >Proceso mediante el cual se implantan las medidas técnicas y organizativas necesarias para reducir las vulnerabilidades del servidor.
