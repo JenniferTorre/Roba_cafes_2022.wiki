@@ -250,6 +250,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **OS/2 **
 > es un sistema operativo de IBM que intentó suceder a DOS como sistema operativo de las computadoras personales. Se desarrolló inicialmente de manera conjunta entre Microsoft e IBM, hasta que la primera decidió seguir su camino con su Windows 3.0 e IBM se ocupó en solitario de OS/2.
 
+**OSINT (Open Source INTelligence)**
+> traducido como Inteligencia de Fuentes Abiertas, hace referencia al conjunto de técnicas y herramientas para recopilar información pública, analizar los datos y correlacionarlos convirtiéndolos en conocimiento útil.
+
 ### P
 **------------P------------**
 
