@@ -218,6 +218,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **MIDDLEWARE**
 > Software que brinda servicios y funciones comunes a las aplicaciones, además de lo que ofrece el sistema operativo. Generalmente, se encarga de la gestión de los datos, los servicios de aplicaciones, la mensajería, la autenticación y la gestión de las API.
 
+**MINIX**
+>  es un clon del sistema operativo Unix distribuido junto con su código fuente y desarrollado por el profesor Andrew S. Tanenbaum en 1987 . El último lanzamiento oficial de Minix es 3.0 y es de octubre de 2005 .
+
 ### N
 **------------N------------**
 
