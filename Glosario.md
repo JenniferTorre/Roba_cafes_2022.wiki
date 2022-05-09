@@ -322,7 +322,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 ![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
 
-
+**SLES for SAP**
+> SUSE Linux Enterprise Server (SLES) para aplicaciones SAP es la plataforma Linux líder para SAP HANA, SAP NetWeaver, SAP S/4HANA y SAP Business Applications que proporciona un rendimiento optimizado y un tiempo de inactividad reducido, así como implementaciones de sistemas SAP más rápidas.
 
 ### T
 **------------T------------**
