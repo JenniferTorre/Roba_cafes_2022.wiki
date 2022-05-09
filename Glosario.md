@@ -44,6 +44,8 @@
 
 **Ases** >
 
+**Azure Resources Groups**
+> son colecciones lógicas de máquinas virtuales, cuentas de almacenamiento, redes virtuales, aplicaciones web, bases de datos o servidores de bases de datos.
 
 ### B
 **------------B------------**
