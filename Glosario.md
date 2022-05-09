@@ -268,6 +268,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **PureStorage**
 >Herramienta de administración de almacenamiento.
 
+**Pi-hole**
+> es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
+
 ### Q
 **------------Q------------**
 
