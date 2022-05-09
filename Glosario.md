@@ -222,6 +222,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **MINIX**
 >  es un clon del sistema operativo Unix distribuido junto con su código fuente y desarrollado por el profesor Andrew S. Tanenbaum en 1987 . El último lanzamiento oficial de Minix es 3.0 y es de octubre de 2005 .
 
+**MS-DOS  **
+> fue el primer sistema operativo para la PC de IBM . Fue lanzado con IBM PC en 1981 y tenía ocho versiones principales antes de que Microsoft detuviera su desarrollo en 2000 . Fue el producto clave en la conversión de Microsoft de una empresa de lenguajes de programación a una empresa de desarrollo de software.
+
 ### N
 **------------N------------**
 
