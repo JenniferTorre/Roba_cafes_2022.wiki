@@ -133,7 +133,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 ### G
 **------------G------------**
 
-
+**GPL3**
+>  Licencia Pública General de GNU es una licencia de derecho de autor ampliamente usada en el mundo del software libre y código abierto,6​ y garantiza a los usuarios finales la libertad de usar, estudiar, compartir y modificar el software. 
 
 ### H
 **------------H------------**
