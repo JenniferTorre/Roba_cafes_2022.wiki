@@ -45,7 +45,7 @@
 **Ases** >
 
 **Azure Resources Groups**
-> son colecciones lógicas de máquinas virtuales, cuentas de almacenamiento, redes virtuales, aplicaciones web, bases de datos o servidores de bases de datos.
+> Son colecciones lógicas de máquinas virtuales, cuentas de almacenamiento, redes virtuales, aplicaciones web, bases de datos o servidores de bases de datos.
 
 ### B
 **------------B------------**
@@ -55,10 +55,10 @@
 
 
 **Balanceador de Cargas** 
-> herramienta, la cual direcciona a un cliente al servidor web que se encuentre con mayor disponibilidad entre los que cuentan con el mismo contenido.
+> Herramienta, la cual direcciona a un cliente al servidor web que se encuentre con mayor disponibilidad entre los que cuentan con el mismo contenido.
 
 **Bastionado de servidor**
->Proceso mediante el cual se implantan las medidas técnicas y organizativas necesarias para reducir las vulnerabilidades del servidor.
+> Proceso mediante el cual se implantan las medidas técnicas y organizativas necesarias para reducir las vulnerabilidades del servidor.
 
 
 ### C
@@ -109,10 +109,10 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Zona desmilitarizada
 
 **DEVOPS**
-> es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
+> Es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
 **DR-DOS**
-> es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
+> Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
 
 ### E
 **------------E------------**
@@ -186,10 +186,10 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **------------K------------**
 
 **Kanban**
->Herramienta para asignación y gestión de tareas.
+> Herramienta para asignación y gestión de tareas.
 
 **KeyStore**
->Herramienta para el almacenamiento de certificados.
+> Herramienta para el almacenamiento de certificados.
 
 **KPI**
 > "Key Performance Indicator" son todas las variables, factores y unidades de medida para generar una estrategia de marketing.
@@ -223,16 +223,16 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 > Software que brinda servicios y funciones comunes a las aplicaciones, además de lo que ofrece el sistema operativo. Generalmente, se encarga de la gestión de los datos, los servicios de aplicaciones, la mensajería, la autenticación y la gestión de las API.
 
 **MINIX**
->  es un clon del sistema operativo Unix distribuido junto con su código fuente y desarrollado por el profesor Andrew S. Tanenbaum en 1987 . El último lanzamiento oficial de Minix es 3.0 y es de octubre de 2005 .
+> Es un clon del sistema operativo Unix distribuido junto con su código fuente y desarrollado por el profesor Andrew S. Tanenbaum en 1987 . El último lanzamiento oficial de Minix es 3.0 y es de octubre de 2005 .
 
-**MS-DOS  **
-> fue el primer sistema operativo para la PC de IBM . Fue lanzado con IBM PC en 1981 y tenía ocho versiones principales antes de que Microsoft detuviera su desarrollo en 2000 . Fue el producto clave en la conversión de Microsoft de una empresa de lenguajes de programación a una empresa de desarrollo de software.
+**MS-DOS**
+> Fue el primer sistema operativo para la PC de IBM . Fue lanzado con IBM PC en 1981 y tenía ocho versiones principales antes de que Microsoft detuviera su desarrollo en 2000 . Fue el producto clave en la conversión de Microsoft de una empresa de lenguajes de programación a una empresa de desarrollo de software.
 
 ### N
 **------------N------------**
 
 **NRF**
->Solicitudes para ver flujos de conectividad.
+> Solicitudes para ver flujos de conectividad.
 
 
 ### Ñ
@@ -250,11 +250,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
 
-**OS/2 **
-> es un sistema operativo de IBM que intentó suceder a DOS como sistema operativo de las computadoras personales. Se desarrolló inicialmente de manera conjunta entre Microsoft e IBM, hasta que la primera decidió seguir su camino con su Windows 3.0 e IBM se ocupó en solitario de OS/2.
+**OS/2**
+> Es un sistema operativo de IBM que intentó suceder a DOS como sistema operativo de las computadoras personales. Se desarrolló inicialmente de manera conjunta entre Microsoft e IBM, hasta que la primera decidió seguir su camino con su Windows 3.0 e IBM se ocupó en solitario de OS/2.
 
 **OSINT (Open Source INTelligence)**
-> traducido como Inteligencia de Fuentes Abiertas, hace referencia al conjunto de técnicas y herramientas para recopilar información pública, analizar los datos y correlacionarlos convirtiéndolos en conocimiento útil.
+> Traducido como Inteligencia de Fuentes Abiertas, hace referencia al conjunto de técnicas y herramientas para recopilar información pública, analizar los datos y correlacionarlos convirtiéndolos en conocimiento útil.
 
 ### P
 **------------P------------**
@@ -272,10 +272,10 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 > Motor de BBDD como SQL, MySQL, etc.
 
 **PureStorage**
->Herramienta de administración de almacenamiento.
+> Herramienta de administración de almacenamiento.
 
 **Pi-hole**
-> es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
+> Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
 ### Q
 **------------Q------------**
