@@ -40,7 +40,7 @@
 
 
 **ARR** 
-> "Application Request Routing" es una extensión de IIS, que le permite que funcione como un balanceo de carga.
+> "Application Request Routing" es una extensión de IIS, que le permite que funcione como un equilibrador de carga.
 
 
 **Ases** >
