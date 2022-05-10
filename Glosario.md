@@ -1,6 +1,5 @@
 # GLOSARIO
 ## Términos y definiciones
-## Cambio hecho en branch de pelayo
 [A](#A) [B](#B) [C](#C) [D](#D) [E](#E) [F](#F) [G](#G) [H](#H) [I](#I) [J](#J) [K](#K) [L](#L) [M](#M) [N](#N) [Ñ](#Ñ) [O](#O) [P](#P) [Q](#Q) [R](#R) [S](#S) [T](#T) [U](#U) [V](#V) [W](#W) [X](#X) [Y](#Y) [Z](#Z)
 
 ### A
@@ -39,7 +38,8 @@
                funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
 
-**ARR de Fénix** > Application Request Routing es una extensión que permite aumentar la escalabilidad y la fiabilidad de las aplicaciones Web desplegadas sobre IIS mediante el enrutamiento de peticiones basado en reglas, permitiéndonos añadir balanceo de carga  o cache de contenidos.
+**ARR** 
+> es una extensión que permite aumentar la escalabilidad y la fiabilidad de las aplicaciones Web desplegadas sobre IIS mediante el enrutamiento de peticiones basado en reglas, permitiéndonos añadir balanceo de carga o cache de contenidos.
 
 
 **Ases** >
