@@ -39,7 +39,7 @@
                funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
 
-**ARR de Fénix** >
+**ARR de Fénix** > Application Request Routing es una extensión que permite aumentar la escalabilidad y la fiabilidad de las aplicaciones Web desplegadas sobre IIS mediante el enrutamiento de peticiones basado en reglas, permitiéndonos añadir balanceo de carga  o cache de contenidos.
 
 
 **Ases** >
