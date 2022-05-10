@@ -154,7 +154,8 @@ Los eventos son incidencias de monitorizaciones (Todos los eventos son incidenci
 
 ![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
 
-**IIS**>
+**IIS**
+>Es un  servidor web y un conjunto de servicios para el sistema operativo Microsoft Windows. Originalmente era parte del Option Pack para Windows NT.
 
 **IOT** 
 > Es un framework para la gestión de servicios.
