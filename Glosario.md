@@ -115,6 +115,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **DASHBOARD / PANELES DE MONITORIZACIÓN**
  > simplifican las tareas de medición analíticas, permiten identificar las métricas más adecuadas y sobre todo, facilitan la interpretación y reporting de los datos para establecer las conclusiones principales
 
+**Dynatrace**
+> Herramienta de diagnóstico y medición de experiencia de usuario.
+
 ### E
 **------------E------------**
 
@@ -280,6 +283,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Pi-hole**
 > Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
+**Problema**
+> Cúmulo de incidencias.
+
 ### Q
 **------------Q------------**
 
@@ -337,6 +343,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **SLES for SAP**
 > SUSE Linux Enterprise Server (SLES) para aplicaciones SAP es la plataforma Linux líder para SAP HANA, SAP NetWeaver, SAP S/4HANA y SAP Business Applications que proporciona un rendimiento optimizado y un tiempo de inactividad reducido, así como implementaciones de sistemas SAP más rápidas.
 
+**Splunk**
+> Herramienta de monitorización.
+
 ### T
 **------------T------------**
 
@@ -344,6 +353,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 
 **Tridion** >
+
+**Tech Lead** >
 
 
 ### U
