@@ -158,7 +158,8 @@ Los eventos son incidencias de monitorizaciones (Todos los eventos son incidenci
 **HPSA**
 > "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
-
+**HARDENING**
+> consiste en el endurecimiento del sistema, con el fin de reducir y evitar las amenazas y los peligros de este.
 
 ### I
 **------------I------------**
