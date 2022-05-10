@@ -39,7 +39,8 @@
                funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
 
-**ARR de Fénix** >
+**ARR** 
+> "Application Request Routing" es una extensión de IIS, que le permite que funcione como un balanceo de carga.
 
 
 **Ases** >
