@@ -112,6 +112,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **DR-DOS**
 > Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
 
+**DASHBOARD / PANELES DE MONITORIZACIÓN**
+ > simplifican las tareas de medición analíticas, permiten identificar las métricas más adecuadas y sobre todo, facilitan la interpretación y reporting de los datos para establecer las conclusiones principales
 
 ### E
 **------------E------------**
