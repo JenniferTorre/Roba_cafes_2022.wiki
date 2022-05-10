@@ -95,14 +95,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Common Vulnerabilities and Exposures
 
 **CHG** 
-<<<<<<< HEAD
->
-Change Management
-Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
-=======
-> Change Management
-> Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
->>>>>>> 0b4a540de660622415c58367ea2173aa1c44ed24
+> (Change Management)Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
 **CI** 
 > Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
