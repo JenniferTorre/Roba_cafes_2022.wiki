@@ -103,6 +103,10 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **CI/CD**
 > Generalmente  refiere a las prácticas combinadas de integracion continua y entrega continua. En el contexto de comunicacion corporativa, también puede referirse al proceso global de diseño corporativo e identidad corporativa.
+
+**CLOUD COMPUTING**
+> es una tecnología que permite acceso remoto a softwares, almacenamiento de archivos y procesamiento de datos por medio de Internet, siendo así, una alternativa a la ejecución en una computadora personal o servidor local. En el modelo de nube, no hay necesidad de instalar aplicaciones localmente en computadoras.
+
 ### D
 **------------D------------**
 
