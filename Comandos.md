@@ -281,7 +281,26 @@ passwd: cambiar contraseña.
 
 passwd user1: cambiar la contraseña de un usuario (solamente por root).
 
-chage -E 2011-12-31 user1: colocar un plazo para la contraseña del usuario. En este caso dice que la clave expira el 31 de diciembre de 2011.
+Chage: El comando chage nos permite configurar el vencimiento de la contraseña de un usuario, así como establecer la caducidad de la cueenta de un usuario. El sistema utiliza esta infrmación para determinar cuándo un usuario debe cambiar su contraseña
+    
+    La sintáxis es CHAGE [opciones] [usuario]
+    
+    Opciones de Chage:
+
+    -E [AAAA-(M)M-DD] -> Establece la fecha de caducidad de la cuenta a la fecha introducida
+    -d [AAAA-(M)M-DD] -> Días desde el 1 de Enero de 1970 que se cambió la contraseña
+    -W [DD]           -> Establecer días de aviso antes de la expiración
+    -m [DD]           -> El numero mínimo de días entre el cambio de contraseñas 
+    -M [DD]           -> Indica el número de días que la contraseña es válida
+    -I [DD]           -> Días desde que expiró la contraseña hasta que la cuenta se bloquee si no 
+                         se renueva la contraseña. El valor -1 desactiva esta función
+
+    -Funciones Extras del comando CHAGE:
+        - Chage -E -1 -> Deshabilita el vencimiento de la cuenta
+        - Chage -m X -M X -> Se cambia la contraseña cada X días
+        - Chage -d 0 -> Obligar a cambiar al clave en el próximo acceso
+        - Chage -m 0 -M 99999 -I -1 -E -1 -> Deshabilitar por completo la caducidad de la contraseña
+
 pwck: chequear la sintaxis correcta el formato de fichero de ‘/etc/passwd’ y la existencia de usuarios.
 
 grpck: chequear la sintaxis correcta y el formato del fichero ‘/etc/group’ y la existencia de grupos.
