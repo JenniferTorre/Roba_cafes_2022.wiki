@@ -365,7 +365,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **VDI** >
 
 
-**VPN** >
+**VPN** 
+> Una "Red Privada Virtual" es una tecnología que permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus propios equipos estuvieran conectados directamente a la red privada.
 
 
 
@@ -384,7 +385,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **------------X------------**
 
 **XFS**
-> es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
+> Es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
 
 ### Y
 **------------Y------------**
