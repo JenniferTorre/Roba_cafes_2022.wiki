@@ -307,7 +307,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 ### S
 **------------S------------**
 
-**SAMBA**>
+**SAMBA**
 > Implementación libre del protocolo de archivos compartidos de Microsoft Windows (antiguamente llamado SMB, renombrado recientemente a CIFS) para sistemas de tipo UNIX. De esta forma, es posible que equipos con GNU/Linux, Mac OS X o Unix en general se vean como servidores o actúen como clientes en redes Windows.
 
 **SAP**
