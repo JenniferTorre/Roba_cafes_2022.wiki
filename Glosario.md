@@ -108,6 +108,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **DMZ**
 > Zona desmilitarizada
+
 **DEVOPS**
 > Es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
@@ -296,12 +297,13 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **------------S------------**
 
 **SAMBA**>
+> Implementación libre del protocolo de archivos compartidos de Microsoft Windows (antiguamente llamado SMB, renombrado recientemente a CIFS) para sistemas de tipo UNIX. De esta forma, es posible que equipos con GNU/Linux, Mac OS X o Unix en general se vean como servidores o actúen como clientes en redes Windows.
 
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
 **SNX**
-
+> "Synthetix" es una plataforma encargada de crear valores sintéticos que permiten interactuar con distintos activos como si se tratase de una representación nativa de los mismos pero en un mercado completamente descentralizado.
 
 **SCRUM**
 
