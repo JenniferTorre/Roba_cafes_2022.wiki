@@ -59,6 +59,8 @@
 **Bastionado de servidor**
 > Proceso mediante el cual se implantan las medidas técnicas y organizativas necesarias para reducir las vulnerabilidades del servidor.
 
+**BTRFS**
+> Es un sistema de archivos copy-on-write anuncuiado por Oracle COrporation para GNU/Linux. Su objetivo es sustituir al actual sistema de archivos ext4, eliminando el mayor de sus limitaciones, en especial con el tamaño máximo de los ficheros; además de la adopción de nuevas tecnologías no soportadas por ext3. Se afirma también que se "centrará en la tolerancia a fallos, reparación y fácil administración".
 
 ### C
 **------------C------------**
@@ -286,6 +288,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 ### R
 **------------R------------**
 
+**ReiserFS**
+> Es un sistema de archivos de propósito general, diseñado e implementacion de archivos de prósito general, diseñado e implementado por un equipo de la empresa Namesys, liderado por Hans Reiser.
 
 
 ### S
