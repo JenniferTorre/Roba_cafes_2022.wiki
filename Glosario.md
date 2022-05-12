@@ -396,7 +396,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### X
 **------------X------------**
 
-
+**XFS**
+> es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
 
 ### Y
 **------------Y------------**
