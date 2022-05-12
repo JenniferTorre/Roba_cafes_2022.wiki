@@ -70,7 +70,7 @@
 
 **CDN**
 > Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
-> En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
+En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
 
 
 **CLOUDFlARE**
@@ -95,7 +95,7 @@
 
 **CHG** 
 > "Computer Handels Gesellschaft" es una tecnología de los años 80 que ayudó a los clientes que deseaban transformar sus sistemas. 
-> Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los principales actores internacionales y gestores tecnológicos independientes de entidades financieras de los sectores de TI, equipamiento industrial y tecnología sanitaria.
+Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los principales actores internacionales y gestores tecnológicos independientes de entidades financieras de los sectores de TI, equipamiento industrial y tecnología sanitaria.
 
 **Change Management**
 > Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
@@ -232,7 +232,7 @@
 
 **Mean Time Between Failures (MTBF)** 
 > Es el tiempo medio entre las averías de un activo, una métrica importante donde la tasa de indisponibilidad de los activos debe ser gestionada.
-> El MTBF se convierte en un indicador de rendimiento muy importante para los activos más críticos y esta métrica no prevé ningún mantenimiento programado, como inspecciones, recalibraciones o reemplazos de piezas preventivas.
+El MTBF se convierte en un indicador de rendimiento muy importante para los activos más críticos y esta métrica no prevé ningún mantenimiento programado, como inspecciones, recalibraciones o reemplazos de piezas preventivas.
 
 ### N
 **------------N------------**
