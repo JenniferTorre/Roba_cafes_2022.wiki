@@ -231,6 +231,10 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Mean Time to Repair (MTTR)**
 > es el tiempo medio de reparación, una de las métricas más utilizadas por los gestores de mantenimiento. Como su nombre indica, el MTTR representa el tiempo medio necesario para resolver fallos y reparar el activo que sufrió una avería, devolviéndole las condiciones normales de funcionamiento. El tiempo total de mantenimiento de un equipo comienza cuando ocurre el incidente y termina cuando el activo vuelve a su función normal.
 
+**Mean Time Between Failures (MTBF)** 
+> es el tiempo medio entre las averías de un activo, una métrica importante donde la tasa de indisponibilidad de los activos debe ser gestionada.
+El MTBF se convierte en un indicador de rendimiento muy importante para los activos más críticos y esta métrica no prevé ningún mantenimiento programado, como inspecciones, recalibraciones o reemplazos de piezas preventivas.
+
 ### N
 **------------N------------**
 
