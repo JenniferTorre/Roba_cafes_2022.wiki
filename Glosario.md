@@ -70,7 +70,7 @@
 
 **CDN**
 > Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
-En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
+> En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
 
 
 **CLOUDFlARE**
@@ -94,7 +94,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Common Vulnerabilities and Exposures
 
 **CHG** 
->
+> "Computer Handels Gesellschaft" es una tecnología de los años 80 que ayudó a los clientes que deseaban transformar sus sistemas. 
+> Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los principales actores internacionales y gestores tecnológicos independientes de entidades financieras de los sectores de TI, equipamiento industrial y tecnología sanitaria.
+
 **Change Management**
 > Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
@@ -174,8 +176,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Es un framework para la gestión de servicios.
 
 **ITIL** 
-> Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
-con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
+> Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
 ### J
 **------------J------------**
@@ -230,8 +231,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 > es el tiempo medio de reparación, una de las métricas más utilizadas por los gestores de mantenimiento. Como su nombre indica, el MTTR representa el tiempo medio necesario para resolver fallos y reparar el activo que sufrió una avería, devolviéndole las condiciones normales de funcionamiento. El tiempo total de mantenimiento de un equipo comienza cuando ocurre el incidente y termina cuando el activo vuelve a su función normal.
 
 **Mean Time Between Failures (MTBF)** 
-> es el tiempo medio entre las averías de un activo, una métrica importante donde la tasa de indisponibilidad de los activos debe ser gestionada.
-El MTBF se convierte en un indicador de rendimiento muy importante para los activos más críticos y esta métrica no prevé ningún mantenimiento programado, como inspecciones, recalibraciones o reemplazos de piezas preventivas.
+> Es el tiempo medio entre las averías de un activo, una métrica importante donde la tasa de indisponibilidad de los activos debe ser gestionada.
+> El MTBF se convierte en un indicador de rendimiento muy importante para los activos más críticos y esta métrica no prevé ningún mantenimiento programado, como inspecciones, recalibraciones o reemplazos de piezas preventivas.
 
 ### N
 **------------N------------**
@@ -251,9 +252,6 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 ### O
 **------------O------------**
-
-**OMI** 
-> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
@@ -307,7 +305,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 ### S
 **------------S------------**
 
-**SAMBA**>
+**SAMBA**
 > Implementación libre del protocolo de archivos compartidos de Microsoft Windows (antiguamente llamado SMB, renombrado recientemente a CIFS) para sistemas de tipo UNIX. De esta forma, es posible que equipos con GNU/Linux, Mac OS X o Unix en general se vean como servidores o actúen como clientes en redes Windows.
 
 **SAP**
