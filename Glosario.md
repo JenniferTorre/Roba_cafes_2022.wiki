@@ -92,7 +92,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Common Vulnerabilities and Exposures
 
 **CHG** 
-> (Change Management)Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
+>
+**Change Management**
+> Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
 **CI** 
 > Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
@@ -104,7 +106,6 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **DMZ**
 > Zona desmilitarizada
-
 **DEVOPS**
 > Es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
@@ -143,8 +144,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **HPSA**
 > "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
-**HARDENING**
-> consiste en el endurecimiento del sistema, con el fin de reducir y evitar las amenazas y los peligros de este.
+
 
 ### I
 **------------I------------**
@@ -219,6 +219,13 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **MS-DOS**
 > Fue el primer sistema operativo para la PC de IBM . Fue lanzado con IBM PC en 1981 y tenía ocho versiones principales antes de que Microsoft detuviera su desarrollo en 2000 . Fue el producto clave en la conversión de Microsoft de una empresa de lenguajes de programación a una empresa de desarrollo de software.
 
+**Mean Time to Repair (MTTR)**
+> es el tiempo medio de reparación, una de las métricas más utilizadas por los gestores de mantenimiento. Como su nombre indica, el MTTR representa el tiempo medio necesario para resolver fallos y reparar el activo que sufrió una avería, devolviéndole las condiciones normales de funcionamiento. El tiempo total de mantenimiento de un equipo comienza cuando ocurre el incidente y termina cuando el activo vuelve a su función normal.
+
+**Mean Time Between Failures (MTBF)** 
+> es el tiempo medio entre las averías de un activo, una métrica importante donde la tasa de indisponibilidad de los activos debe ser gestionada.
+El MTBF se convierte en un indicador de rendimiento muy importante para los activos más críticos y esta métrica no prevé ningún mantenimiento programado, como inspecciones, recalibraciones o reemplazos de piezas preventivas.
+
 ### N
 **------------N------------**
 
@@ -283,6 +290,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 ### S
 **------------S------------**
+
+**SAMBA**>
 
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
@@ -369,7 +378,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### X
 **------------X------------**
 
-
+**XFS**
+> es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
 
 ### Y
 **------------Y------------**
