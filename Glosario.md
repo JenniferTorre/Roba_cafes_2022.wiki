@@ -95,7 +95,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Common Vulnerabilities and Exposures
 
 **CHG** 
-> (Change Management)Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
+>
+**Change Management**
+> Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
 **CI** 
 > Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
@@ -105,21 +107,11 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **DMZ**
 > Zona desmilitarizada
-
 **DEVOPS**
 > Es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
 **DR-DOS**
 > Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
-<<<<<<< HEAD
-=======
-
-**DASHBOARD / PANELES DE MONITORIZACIÓN**
- > simplifican las tareas de medición analíticas, permiten identificar las métricas más adecuadas y sobre todo, facilitan la interpretación y reporting de los datos para establecer las conclusiones principales
-
-**Dynatrace**
-> Herramienta de diagnóstico y medición de experiencia de usuario.
->>>>>>> c3dcaea992a70d1748f35eb843516d76f12d444c
 
 ### E
 **------------E------------**
@@ -153,8 +145,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **HPSA**
 > "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
-**HARDENING**
-> consiste en el endurecimiento del sistema, con el fin de reducir y evitar las amenazas y los peligros de este.
+
 
 ### I
 **------------I------------**
@@ -286,9 +277,6 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Pi-hole**
 > Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
-**Problema**
-> Cúmulo de incidencias.
-
 ### Q
 **------------Q------------**
 
@@ -308,6 +296,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 ### S
 **------------S------------**
+
+**SAMBA**>
 
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
@@ -346,9 +336,6 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **SLES for SAP**
 > SUSE Linux Enterprise Server (SLES) para aplicaciones SAP es la plataforma Linux líder para SAP HANA, SAP NetWeaver, SAP S/4HANA y SAP Business Applications que proporciona un rendimiento optimizado y un tiempo de inactividad reducido, así como implementaciones de sistemas SAP más rápidas.
 
-**Splunk**
-> Herramienta de monitorización.
-
 ### T
 **------------T------------**
 
@@ -356,8 +343,6 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 
 **Tridion** >
-
-**Tech Lead** >
 
 
 ### U
