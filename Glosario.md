@@ -253,7 +253,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **------------O------------**
 
 **OMI** 
-> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
+> 
 
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
