@@ -119,12 +119,8 @@ Los eventos son incidencias de monitorizaciones (Todos los eventos son incidenci
 **DEVOPS**
 > Es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
-<<<<<<< HEAD
-
-=======
 **DR-DOS**
 > Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
->>>>>>> 0b4a540de660622415c58367ea2173aa1c44ed24
 
 ### E
 **------------E------------**
