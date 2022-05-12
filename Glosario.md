@@ -112,7 +112,6 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **DR-DOS**
 > Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
->>>>>>> 3b4f73856041b7fc9bcf4d201df59a8ea9f69e80
 
 ### E
 **------------E------------**
