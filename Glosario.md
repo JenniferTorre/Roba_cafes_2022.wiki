@@ -38,21 +38,26 @@
                funcionamiento. Todo está preinstalado, preintegrado, y listo para funcionar.
 
 
-**ARR de Fénix** >
+**ARR** 
+> "Application Request Routing" Es una extensión que permite aumentar la escalabilidad y la fiabilidad de las aplicaciones Web desplegadas sobre IIS mediante el enrutamiento de peticiones basado en reglas, permitiéndonos añadir balanceo de carga o cache de contenidos.
 
 
-**Ases** >
 
+**Azure Resources Groups**
+> Son colecciones lógicas de máquinas virtuales, cuentas de almacenamiento, redes virtuales, aplicaciones web, bases de datos o servidores de bases de datos.
 
 ### B
 **------------B------------**
 
 **Bitbucket**
-> Como un git.
+> Bitbucket es un servicio de alojamiento basado en web, para los proyectos que utilizan el sistema de control de versiones Mercurial y Git.
 
 
-**Balanceador de Cargas** >
+**Balanceador de Cargas** 
+> Herramienta, la cual direcciona a un cliente al servidor web que se encuentre con mayor disponibilidad entre los que cuentan con el mismo contenido.
 
+**Bastionado de servidor**
+> Proceso mediante el cual se implantan las medidas técnicas y organizativas necesarias para reducir las vulnerabilidades del servidor.
 
 
 ### C
@@ -91,22 +96,26 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **CHG** 
 >
--Change Management
--Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
+**Change Management**
+> Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
-**CI** > 
--Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
+**CI** 
+> Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
 
 ### D
 **------------D------------**
 
 **DMZ**
 > Zona desmilitarizada
-=======
 **DEVOPS**
-> es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
+> Es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
+<<<<<<< HEAD
 
+=======
+**DR-DOS**
+> Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
+>>>>>>> 3b4f73856041b7fc9bcf4d201df59a8ea9f69e80
 
 ### E
 **------------E------------**
@@ -124,7 +133,6 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 
 **F5**
-
 > El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
@@ -132,7 +140,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 ### G
 **------------G------------**
 
-
+**GPL3**
+>  Licencia Pública General de GNU es una licencia de derecho de autor ampliamente usada en el mundo del software libre y código abierto,6​ y garantiza a los usuarios finales la libertad de usar, estudiar, compartir y modificar el software. 
 
 ### H
 **------------H------------**
@@ -146,7 +155,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **------------I------------**
 
 **IaaS**
->La infraestructura como servicio, tambien conocida como servicios de infraestructura en la nube, es un tipo de cloud computing que ofrece la infraestructura de TI a los usuarios finales a través de internet. Por lo general, se la asocia con la informática sin servidor.
+> La infraestructura como servicio, tambien conocida como servicios de infraestructura en la nube, es un tipo de cloud computing que ofrece la infraestructura de TI a los usuarios finales a través de internet. Por lo general, se la asocia con la informática sin servidor.
 
 **IAC** 
 > "Infraestructure as Code". Describe el lenguaje informático no solo de software, sino también la infraestructura necesaria para ejecutarlo.
@@ -156,7 +165,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 ![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
 
-**IIS**>
+**IIS**
+>Es un  servidor web y un conjunto de servicios para el sistema operativo Microsoft Windows. Originalmente era parte del Option Pack para Windows NT.
 
 **IOT** 
 > Es un framework para la gestión de servicios.
@@ -178,6 +188,12 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 ### K
 **------------K------------**
+
+**Kanban**
+> Herramienta para asignación y gestión de tareas.
+
+**KeyStore**
+> Herramienta para el almacenamiento de certificados.
 
 **KPI**
 > "Key Performance Indicator" son todas las variables, factores y unidades de medida para generar una estrategia de marketing.
@@ -210,9 +226,17 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **MIDDLEWARE**
 > Software que brinda servicios y funciones comunes a las aplicaciones, además de lo que ofrece el sistema operativo. Generalmente, se encarga de la gestión de los datos, los servicios de aplicaciones, la mensajería, la autenticación y la gestión de las API.
 
+**MINIX**
+> Es un clon del sistema operativo Unix distribuido junto con su código fuente y desarrollado por el profesor Andrew S. Tanenbaum en 1987 . El último lanzamiento oficial de Minix es 3.0 y es de octubre de 2005 .
+
+**MS-DOS**
+> Fue el primer sistema operativo para la PC de IBM . Fue lanzado con IBM PC en 1981 y tenía ocho versiones principales antes de que Microsoft detuviera su desarrollo en 2000 . Fue el producto clave en la conversión de Microsoft de una empresa de lenguajes de programación a una empresa de desarrollo de software.
+
 ### N
 **------------N------------**
 
+**NRF**
+> Solicitudes para ver flujos de conectividad.
 
 
 ### Ñ
@@ -230,7 +254,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
 
+**OS/2**
+> Es un sistema operativo de IBM que intentó suceder a DOS como sistema operativo de las computadoras personales. Se desarrolló inicialmente de manera conjunta entre Microsoft e IBM, hasta que la primera decidió seguir su camino con su Windows 3.0 e IBM se ocupó en solitario de OS/2.
 
+**OSINT (Open Source INTelligence)**
+> Traducido como Inteligencia de Fuentes Abiertas, hace referencia al conjunto de técnicas y herramientas para recopilar información pública, analizar los datos y correlacionarlos convirtiéndolos en conocimiento útil.
 
 ### P
 **------------P------------**
@@ -247,7 +275,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Postgress** 
 > Motor de BBDD como SQL, MySQL, etc.
 
+**PureStorage**
+> Herramienta de administración de almacenamiento.
 
+**Pi-hole**
+> Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
 ### Q
 **------------Q------------**
@@ -269,13 +301,16 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### S
 **------------S------------**
 
+**SAMBA**>
+
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
-<<<<<<< HEAD
 **SNX**
-=======
+> "Synthetix" es una plataforma encargada de crear valores sintéticos que permiten interactuar con distintos activos como si se tratase de una representación nativa de los mismos pero en un mercado completamente descentralizado.
+
 **SCRUM**
+
 > Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
 **SDM**
@@ -286,7 +321,6 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **SLAs** 
 > Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
->>>>>>> 32ea14929bfef6fdc867fc6cffe69c6282526d2c
 
 **Servicios extendidos** >
 
@@ -295,14 +329,16 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 
 **SGCAM** >
 
-**ServiceNow** >
+**ServiceNow**
+>Herramienta de ticketing.
 
 **SaaS**
 > "Software as a Service" -> Software como servicio. En este servicio el usuario no tiene acceso al software instalado, ni a su configuración, (en el IaaS sí no tiene, y en el Paas sólo tiene acceso al software que forme la plataforma de desarrollo a utilizar). 
 
 ![Esquema de conceptos IaaS SaaS PaaS](./img/img_iaas_paas_saas.png)
 
-
+**SLES for SAP**
+> SUSE Linux Enterprise Server (SLES) para aplicaciones SAP es la plataforma Linux líder para SAP HANA, SAP NetWeaver, SAP S/4HANA y SAP Business Applications que proporciona un rendimiento optimizado y un tiempo de inactividad reducido, así como implementaciones de sistemas SAP más rápidas.
 
 ### T
 **------------T------------**
@@ -362,6 +398,8 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 ### Z
 **------------Z------------**
 
+**Zypper**
+> Es un comando de SUSE que hace la misma función que apt en Ubuntu.
 
 
 
