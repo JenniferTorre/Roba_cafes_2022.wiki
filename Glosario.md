@@ -66,7 +66,6 @@
 **Confluence de telefónica** 
 > Gestor documental (Como una wiki). Almacena documentación.
 
-
 **CDN**
 > Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
 En estos CDNs se replican los contenidos en diferentes redes y países, dirigiendo las solicitudes de los usuarios hasta las copias más cercanas a su red.
@@ -86,10 +85,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **Coveo**
 > Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
 
-
 **CRQ**
 > Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
-
 
 **CVE**
 > Common Vulnerabilities and Exposures
@@ -100,6 +97,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **CI** 
 > Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
 
+**CI/CD**
+> Generalmente  refiere a las prácticas combinadas de integracion continua y entrega continua. En el contexto de comunicacion corporativa, también puede referirse al proceso global de diseño corporativo e identidad corporativa.
 ### D
 **------------D------------**
 
@@ -111,7 +110,6 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **DR-DOS**
 > Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
-
 
 ### E
 **------------E------------**
@@ -168,20 +166,15 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **IOT** 
 > Es un framework para la gestión de servicios.
 
-
 **ITIL** 
 > Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
-
-
 
 ### J
 **------------J------------**
 
 **Jira** 
 > Es un software en línea, para la administración de tareas de un proyecto, el seguimiento de errores e incidencias.
-
-
 
 ### K
 **------------K------------**
@@ -209,14 +202,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Legacy "bios"**
 > El proceso de arranque utilizado por el firmware del BIOS.
 
-
-
 ### M
 **------------M------------**
 
 **Metodología ITIL**
 > Está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
-
 
 **MTG** >
 
@@ -235,18 +225,14 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **NRF**
 > Solicitudes para ver flujos de conectividad.
 
-
 ### Ñ
 **------------Ñ------------**
-
-
 
 ### O
 **------------O------------**
 
 **OMI** 
 > "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
-
 
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
