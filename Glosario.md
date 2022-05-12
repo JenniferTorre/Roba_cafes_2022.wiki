@@ -228,6 +228,9 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **MS-DOS**
 > Fue el primer sistema operativo para la PC de IBM . Fue lanzado con IBM PC en 1981 y tenía ocho versiones principales antes de que Microsoft detuviera su desarrollo en 2000 . Fue el producto clave en la conversión de Microsoft de una empresa de lenguajes de programación a una empresa de desarrollo de software.
 
+**Mean Time to Repair (MTTR)**
+> es el tiempo medio de reparación, una de las métricas más utilizadas por los gestores de mantenimiento. Como su nombre indica, el MTTR representa el tiempo medio necesario para resolver fallos y reparar el activo que sufrió una avería, devolviéndole las condiciones normales de funcionamiento. El tiempo total de mantenimiento de un equipo comienza cuando ocurre el incidente y termina cuando el activo vuelve a su función normal.
+
 ### N
 **------------N------------**
 
