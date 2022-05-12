@@ -236,9 +236,11 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Solicitudes para ver flujos de conectividad.
 
 
-**NUBE PÚBLICA**
+**NUBE PUBLICA**
 > es un modelo de TI cuyos servicios informáticos e infraestructura a la carta los gestiona un proveedor externo y se comparten con varias organizaciones a través de la red pública de Internet.
 
+**NUBE PRIVADA**
+> es un modelo de informática de nube en el que la infraestructura se dedica a una organización de un solo usuario. Una nube privada se puede alojar en el propio centro de datos de una organización, en una instalación de coubicación de terceros o a través de un proveedor de nube privada que ofrezca servicios de alojamiento de nube privada y que pueda ofrecer también infraestructura tradicional de nube multicliente, compartida y pública.
 
 ### Ñ
 **------------Ñ------------**
