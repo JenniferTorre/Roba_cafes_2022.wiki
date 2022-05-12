@@ -241,6 +241,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **NRF**
 > Solicitudes para ver flujos de conectividad.
 
+**NUBE PÚBLICA**
+> es un modelo de TI cuyos servicios informáticos e infraestructura a la carta los gestiona un proveedor externo y se comparten con varias organizaciones a través de la red pública de Internet.
 
 ### Ñ
 **------------Ñ------------**
