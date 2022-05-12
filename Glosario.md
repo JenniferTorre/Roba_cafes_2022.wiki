@@ -59,13 +59,14 @@
 **Bastionado de servidor**
 > Proceso mediante el cual se implantan las medidas técnicas y organizativas necesarias para reducir las vulnerabilidades del servidor.
 
+**BTRFS**
+> Es un sistema de archivos copy-on-write anuncuiado por Oracle COrporation para GNU/Linux. Su objetivo es sustituir al actual sistema de archivos ext4, eliminando el mayor de sus limitaciones, en especial con el tamaño máximo de los ficheros; además de la adopción de nuevas tecnologías no soportadas por ext3. Se afirma también que se "centrará en la tolerancia a fallos, reparación y fácil administración".
 
 ### C
 **------------C------------**
 
 **Confluence de telefónica** 
 > Gestor documental (Como una wiki). Almacena documentación.
-
 
 **CDN**
 > Una CDN (Content Delivery Network o Red de Distribución de Contenido) es un conjunto de servidores ubicados en diferentes puntos de una red que contienen copias locales de ciertos contenidos (vídeos, imágenes, música, documentos, webs, etc.) que están almacenados en otros servidores generalmente alejados geográficamente, de forma que sea posible servir dichos contenidos de manera más eficiente.
@@ -86,10 +87,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **Coveo**
 > Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
 
-
 **CRQ**
 > Petición de cambio dentro de la cual se indican los distintos tickets con las tareas a las realizar.
-
 
 **CVE**
 > Common Vulnerabilities and Exposures
@@ -102,11 +101,14 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **CI** 
 > Permite que los desarolladores incorporen los cambios del código a un repositorio con mayor frecuencia, o incluso a diario.
 
+**CI/CD**
+> Generalmente  refiere a las prácticas combinadas de integracion continua y entrega continua. En el contexto de comunicacion corporativa, también puede referirse al proceso global de diseño corporativo e identidad corporativa.
 ### D
 **------------D------------**
 
 **DMZ**
 > Zona desmilitarizada
+
 **DEVOPS**
 > Es una combinación de los términos ingleses development (desarrollo) y operations (operaciones), designa la unión de personas, procesos y tecnología para ofrecer valor a los clientes de forma constante. Permite que los roles que antes estaban aislados (desarrollo, operaciones de TI, ingeniería de la calidad y seguridad) se coordinen y colaboren para producir productos mejores y más confiables.
 
@@ -167,20 +169,15 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **IOT** 
 > Es un framework para la gestión de servicios.
 
-
 **ITIL** 
 > Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
 con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
-
-
 
 ### J
 **------------J------------**
 
 **Jira** 
 > Es un software en línea, para la administración de tareas de un proyecto, el seguimiento de errores e incidencias.
-
-
 
 ### K
 **------------K------------**
@@ -208,14 +205,11 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 **Legacy "bios"**
 > El proceso de arranque utilizado por el firmware del BIOS.
 
-
-
 ### M
 **------------M------------**
 
 **Metodología ITIL**
 > Está estrechamente vinculada al concepto de administración de TI, mediante la determinación de jerarquías de acceso, toma de decisiones y responsabilidades, con la mayor satisfacción posible de usuarios y clientes, para lograr los objetivos de la organización.
-
 
 **MTG** >
 
@@ -241,18 +235,14 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **NRF**
 > Solicitudes para ver flujos de conectividad.
 
-
 ### Ñ
 **------------Ñ------------**
-
-
 
 ### O
 **------------O------------**
 
 **OMI** 
 > "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
-
 
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
@@ -299,18 +289,21 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 ### R
 **------------R------------**
 
+**ReiserFS**
+> Es un sistema de archivos de propósito general, diseñado e implementacion de archivos de prósito general, diseñado e implementado por un equipo de la empresa Namesys, liderado por Hans Reiser.
 
 
 ### S
 **------------S------------**
 
 **SAMBA**>
+> Implementación libre del protocolo de archivos compartidos de Microsoft Windows (antiguamente llamado SMB, renombrado recientemente a CIFS) para sistemas de tipo UNIX. De esta forma, es posible que equipos con GNU/Linux, Mac OS X o Unix en general se vean como servidores o actúen como clientes en redes Windows.
 
 **SAP**
 > Son soluciones incluyen una serie de módulos funcionales que admiten transacciones para ejecutar procesos comerciales clave, como Contabilidad financiera, Control, Planificación de la Producción, ...
 
 **SNX**
-
+> "Synthetix" es una plataforma encargada de crear valores sintéticos que permiten interactuar con distintos activos como si se tratase de una representación nativa de los mismos pero en un mercado completamente descentralizado.
 
 **SCRUM**
 
@@ -373,7 +366,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **VDI** >
 
 
-**VPN** >
+**VPN** 
+> Una "Red Privada Virtual" es una tecnología que permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus propios equipos estuvieran conectados directamente a la red privada.
 
 
 
@@ -392,7 +386,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **------------X------------**
 
 **XFS**
-> es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
+> Es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
 
 ### Y
 **------------Y------------**
