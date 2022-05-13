@@ -369,7 +369,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 
-**VDI** >
+**VDI**
 >Hace referencia al uso de máquinas virtuales para proporcionar y gestionar escritorios virtuales (Infraestructura de escritorios virtuales).
 
 **VPN** 
