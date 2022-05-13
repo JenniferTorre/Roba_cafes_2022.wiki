@@ -130,7 +130,7 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 **------------F------------**
 
 **Forzadas en código** >
-
+> Forzar en el própio código ciertas configuraciones que pueden ser cambiadas también desde interfaz.
 
 **Frontales Web "Front end"**
 > Es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
@@ -294,7 +294,6 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Es una petición precisa para obtener información en una base de datos o sistema de información.
 
 
-
 ### R
 **------------R------------**
 
@@ -315,7 +314,6 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > "Synthetix" es una plataforma encargada de crear valores sintéticos que permiten interactuar con distintos activos como si se tratase de una representación nativa de los mismos pero en un mercado completamente descentralizado.
 
 **SCRUM**
-
 > Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
 **SDM**
@@ -328,11 +326,10 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
 
 **Servicios extendidos** >
-
-
-**Sources (cambio)** >
+> Protocolos y servicios que pertenecen a la capa de aplicación del modelo OSI y que son los más utilizados por los usuarios.
 
 **SGCAM** >
+> PREGUNTAR: Interlocución con clientes para fijar plan de acción, fechas de implementación y proceso formal de cambio IT (SGCAM en telefónica).
 
 **ServiceNow**
 >Herramienta de ticketing.
@@ -349,16 +346,16 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **------------T------------**
 
 **TLS 1.2** >
-
+> Protocolo encargado de la mayoria de las encriptaciones que se producen en la web.
 
 **Tridion** >
-
+> Gestor de contenidos web que nos permite gestionar nuestras campañas de marketing online.
 
 ### U
 **------------U------------**
 
 **URL Stage** >
-
+> Clon de un sitio web que se utiliza para probar los cambios antes de ponerlos en marcha (preproducción o preview).
 
 
 ### V
@@ -373,7 +370,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 
 **VDI** >
-
+>Hace referencia al uso de máquinas virtuales para proporcionar y gestionar escritorios virtuales (Infraestructura de escritorios virtuales).
 
 **VPN** 
 > Una "Red Privada Virtual" es una tecnología que permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus propios equipos estuvieran conectados directamente a la red privada.
@@ -384,7 +381,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **------------W------------**
 
 **WAF de Akamai** >
- 
+ > Firewall de Akamai (web application firewall).
 
 **Workaround**
 > Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
