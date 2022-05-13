@@ -129,7 +129,7 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 ### F
 **------------F------------**
 
-**Forzadas en código** >
+**Forzadas en código** 
 > Forzar en el própio código ciertas configuraciones que pueden ser cambiadas también desde interfaz.
 
 **Frontales Web "Front end"**
@@ -325,11 +325,11 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **SLAs** 
 > Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
 
-**Servicios extendidos** >
+**Servicios extendidos** 
 > Protocolos y servicios que pertenecen a la capa de aplicación del modelo OSI y que son los más utilizados por los usuarios.
 
-**SGCAM** >
-> PREGUNTAR: Interlocución con clientes para fijar plan de acción, fechas de implementación y proceso formal de cambio IT (SGCAM en telefónica).
+**SGCAM** 
+> Interlocución con clientes para fijar plan de acción, fechas de implementación y proceso formal de cambio IT (SGCAM en telefónica).
 
 **ServiceNow**
 >Herramienta de ticketing.
@@ -348,14 +348,14 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **TLS 1.2** >
 > Protocolo encargado de la mayoria de las encriptaciones que se producen en la web.
 
-**Tridion** >
+**Tridion** 
 > Gestor de contenidos web que nos permite gestionar nuestras campañas de marketing online.
 
 ### U
 **------------U------------**
 
-**URL Stage** >
-> Clon de un sitio web que se utiliza para probar los cambios antes de ponerlos en marcha (preproducción o preview).
+**URL Stage** 
+> Dirección web de pruebas que se utiliza para probar los cambios antes de ponerlos en marcha (preproducción o preview).
 
 
 ### V
