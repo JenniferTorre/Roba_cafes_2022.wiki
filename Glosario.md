@@ -119,9 +119,14 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **DR-DOS**
 > Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
 
+**DATA ARCHIVING**
+> Es el proceso de proteger y retener datos para almacenarlos a largo plazo. El data archiving permite que la información importante se almacene en lugares seguros para que se pueda utilizar cuando sea necesario. A este proceso de almacenamiento generalmente se le aplican algunas políticas, dependiendo de la información en cuestión. 
+
 ### E
 **------------E------------**
 
+**EZCONNECT**
+> es el método de nomenclatura de fácil conexión de Oracle . EZCONNECT elimina la necesidad de realizar búsquedas de nombres de servicios en los archivos tnsnames.ora cuando se conecta a una base de datos Oracle a través de una red TCP/IP . De hecho, no se requiere ningún sistema de nombres o directorios cuando se usa este método, ya que proporciona conectividad lista para usar. Amplía la funcionalidad del método de denominación de host al permitir que los clientes se conecten a una base de datos con un puerto opcional y un nombre de servicio además del nombre de host de la base de datos.
 
 
 ### F
@@ -354,6 +359,9 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 
 **Tridion** >
+
+**TAGS "etiquetas en Azure"**
+> Las etiquetas se aplican a los recursos, grupos de recursos y suscripciones de Azure para organizarlos lógicamente por valores que tengan sentido para su organización. Cada etiqueta consta de un nombre y un par de valores. Por ejemplo, puede aplicar el nombre Entorno y el valor Producción a todos los recursos de producción.
 
 
 ### U
