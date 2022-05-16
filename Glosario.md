@@ -369,7 +369,6 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 **Tridion** 
 > Gestor de contenidos web que nos permite gestionar nuestras campañas de marketing online.
->>>>>>> a1582dc7dfb4b42d9a22c481fce34f9610e36121
 
 ### U
 **------------U------------**
