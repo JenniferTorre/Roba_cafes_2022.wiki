@@ -316,6 +316,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **ReiserFS**
 > Es un sistema de archivos de propósito general, diseñado e implementacion de archivos de prósito general, diseñado e implementado por un equipo de la empresa Namesys, liderado por Hans Reiser.
 
+**RBAC AZURE**
+> El control de acceso basado en roles de Azure (Azure RBAC) ayuda a administrar quién tiene acceso a los recursos de Azure, qué pueden hacer con esos recursos y a qué áreas tienen acceso. Azure RBAC es un sistema de autorización integrado en Azure Resource Manager que proporciona una gestión de acceso detallada de los recursos de Azure. La forma de controlar el acceso a los recursos mediante Azure RBAC es asignar roles de Azure.
 
 ### S
 **------------S------------**
