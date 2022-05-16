@@ -109,6 +109,8 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 **CLOUD COMPUTING**
 > es una tecnología que permite acceso remoto a softwares, almacenamiento de archivos y procesamiento de datos por medio de Internet, siendo así, una alternativa a la ejecución en una computadora personal o servidor local. En el modelo de nube, no hay necesidad de instalar aplicaciones localmente en computadoras.
 
+**CapEx**
+> Inversión previa de dinero en infraestructura física, que se podrá deducir a lo largo del tiempo.
 ### D
 **------------D------------**
 
@@ -147,11 +149,15 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 **GPL3**
 >  Licencia Pública General de GNU es una licencia de derecho de autor ampliamente usada en el mundo del software libre y código abierto,6​ y garantiza a los usuarios finales la libertad de usar, estudiar, compartir y modificar el software. 
 
+**Grupo de recursos**
+> Contenedor que almacena recursos relacionados para una solución de Azure. El grupo de recursos incluye recursos que desea administrar como grupo.
+
 ### H
 **------------H------------**
 
 **HPSA**
 > "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
+
 
 
 
@@ -262,6 +268,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **OSINT (Open Source INTelligence)**
 > Traducido como Inteligencia de Fuentes Abiertas, hace referencia al conjunto de técnicas y herramientas para recopilar información pública, analizar los datos y correlacionarlos convirtiéndolos en conocimiento útil.
 
+**OpEx**
+> Dinero que se invierte en servidios o productos y se factura al instante. No hay costo previo, ya que se para por un servicio o producto a medida que se usa.
 ### P
 **------------P------------**
 
@@ -296,6 +304,9 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 ### R
 **------------R------------**
+
+**Recurso**
+> Elemento manejable que está disponible a través de Azure. Las Máquinas virtuales, redes, subredes, etc son ejemplos de recursos.
 
 **ReiserFS**
 > Es un sistema de archivos de propósito general, diseñado e implementacion de archivos de prósito general, diseñado e implementado por un equipo de la empresa Namesys, liderado por Hans Reiser.
@@ -345,7 +356,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 ### T
 **------------T------------**
 
-**TLS 1.2** >
+**TLS 1.2** 
 > Protocolo encargado de la mayoria de las encriptaciones que se producen en la web.
 
 **Tridion** 
@@ -380,7 +391,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 ### W
 **------------W------------**
 
-**WAF de Akamai** >
+**WAF de Akamai** 
  > Firewall de Akamai (web application firewall).
 
 **Workaround**
