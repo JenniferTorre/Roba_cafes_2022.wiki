@@ -364,11 +364,9 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **TLS 1.2** 
 > Protocolo encargado de la mayoria de las encriptaciones que se producen en la web.
 
-<<<<<<< HEAD
 **TAGS "etiquetas en Azure"**
 > Las etiquetas se aplican a los recursos, grupos de recursos y suscripciones de Azure para organizarlos lógicamente por valores que tengan sentido para su organización. Cada etiqueta consta de un nombre y un par de valores. Por ejemplo, puede aplicar el nombre Entorno y el valor Producción a todos los recursos de producción.
 
-=======
 **Tridion** 
 > Gestor de contenidos web que nos permite gestionar nuestras campañas de marketing online.
 >>>>>>> a1582dc7dfb4b42d9a22c481fce34f9610e36121
