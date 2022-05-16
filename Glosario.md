@@ -62,6 +62,10 @@
 **BTRFS**
 > Es un sistema de archivos copy-on-write anuncuiado por Oracle COrporation para GNU/Linux. Su objetivo es sustituir al actual sistema de archivos ext4, eliminando el mayor de sus limitaciones, en especial con el tamaño máximo de los ficheros; además de la adopción de nuevas tecnologías no soportadas por ext3. Se afirma también que se "centrará en la tolerancia a fallos, reparación y fácil administración".
 
+**BASTION AZURE**
+> Es un servicio que implementa y que le permite conectarse a una máquina virtual mediante su navegador y Azure Portal. El servicio Azure Bastion es un servicio PaaS totalmente administrado por plataforma que usted aprovisiona dentro de su red virtual. Proporciona conectividad RDP/SSH segura y sin inconvenientes a sus máquinas virtuales directamente desde Azure Portal a través de TLS.
+
+
 ### C
 **------------C------------**
 
