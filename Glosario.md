@@ -411,6 +411,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **Workaround**
 > Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
+**Well-Architected Framework**
+>  Es un conjunto de pautas y buenas prácticas para ayudar a los profesionales del cloud a diseñar y optimizar sus soluciones, además de operarlas de manera eficiente. Al adoptar por este framework, se puede  construir y desplegar soluciones de una manera más segura y eficiente.
 
 
 ### X
