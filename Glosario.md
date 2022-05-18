@@ -87,6 +87,8 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **CMDB**
 > Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
+**CMR**
+>
 
 **Coveo**
 > Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
@@ -359,6 +361,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **SLAs** 
 > Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
 
+**SMR**
+>
 **Servicios extendidos** 
 > Protocolos y servicios que pertenecen a la capa de aplicación del modelo OSI y que son los más utilizados por los usuarios.
 
