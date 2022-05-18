@@ -262,6 +262,9 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **NUBE PRIVADA**
 > es un modelo de informática de nube en el que la infraestructura se dedica a una organización de un solo usuario. Una nube privada se puede alojar en el propio centro de datos de una organización, en una instalación de coubicación de terceros o a través de un proveedor de nube privada que ofrezca servicios de alojamiento de nube privada y que pueda ofrecer también infraestructura tradicional de nube multicliente, compartida y pública.
 
+**NOMBRE PERSISTENTES**
+> hace que la administración de dispositivos en el sistema sea más fácil al almacenar la asignación de nombres de dispositivos (por ejemplo, sda, sdb, y otros) y nombres de dispositivos persistentes (provistos por udev en /dev/disk/by-*/) en mensajes de kernel. Esto permite al administrador del sistema identificar los mensajes asociados con un dispositivo, incluso si el nombre del dispositivo cambia de un arranque a otro.
+
 ### Ñ
 **------------Ñ------------**
 
