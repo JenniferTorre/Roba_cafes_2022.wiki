@@ -106,6 +106,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 ### D
 **------------D------------**
 
+**DLL**
+> Es el término con el que se refiere a los archivos con código ejecutable que se carga bajo demanda de un programa por parte del sistema operativo.
+
 **DMZ**
 > Zona desmilitarizada
 
