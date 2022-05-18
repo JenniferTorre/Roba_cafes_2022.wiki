@@ -62,6 +62,10 @@
 **BTRFS**
 > Es un sistema de archivos copy-on-write anuncuiado por Oracle COrporation para GNU/Linux. Su objetivo es sustituir al actual sistema de archivos ext4, eliminando el mayor de sus limitaciones, en especial con el tamaño máximo de los ficheros; además de la adopción de nuevas tecnologías no soportadas por ext3. Se afirma también que se "centrará en la tolerancia a fallos, reparación y fácil administración".
 
+**BASTION AZURE**
+> Es un servicio que implementa y que le permite conectarse a una máquina virtual mediante su navegador y Azure Portal. El servicio Azure Bastion es un servicio PaaS totalmente administrado por plataforma que usted aprovisiona dentro de su red virtual. Proporciona conectividad RDP/SSH segura y sin inconvenientes a sus máquinas virtuales directamente desde Azure Portal a través de TLS.
+
+
 ### C
 **------------C------------**
 
@@ -94,7 +98,9 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Common Vulnerabilities and Exposures
 
 **CHG** 
->
+> "Computer Handels Gesellschaft" es una tecnología de los años 80 que ayudó a los clientes que deseaban transformar sus sistemas. 
+Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los principales actores internacionales y gestores tecnológicos independientes de entidades financieras de los sectores de TI, equipamiento industrial y tecnología sanitaria.
+
 **Change Management**
 > Los eventos son incidencias de monitorizaciones (Todos los eventos son incidencias pero no todas las incidencias son eventos).
 
@@ -103,6 +109,12 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 
 **CI/CD**
 > Generalmente  refiere a las prácticas combinadas de integracion continua y entrega continua. En el contexto de comunicacion corporativa, también puede referirse al proceso global de diseño corporativo e identidad corporativa.
+
+**CLOUD COMPUTING**
+> es una tecnología que permite acceso remoto a softwares, almacenamiento de archivos y procesamiento de datos por medio de Internet, siendo así, una alternativa a la ejecución en una computadora personal o servidor local. En el modelo de nube, no hay necesidad de instalar aplicaciones localmente en computadoras.
+
+**CapEx**
+> Inversión previa de dinero en infraestructura física, que se podrá deducir a lo largo del tiempo.
 ### D
 **------------D------------**
 
@@ -118,16 +130,21 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **DR-DOS**
 > Es un sistema operativo compatible con el MS-DOS para computadoras personales compatibles con el IBM PC.
 
+**DATA ARCHIVING**
+> Es el proceso de proteger y retener datos para almacenarlos a largo plazo. El data archiving permite que la información importante se almacene en lugares seguros para que se pueda utilizar cuando sea necesario. A este proceso de almacenamiento generalmente se le aplican algunas políticas, dependiendo de la información en cuestión. 
+
 ### E
 **------------E------------**
 
+**EZCONNECT**
+> es el método de nomenclatura de fácil conexión de Oracle . EZCONNECT elimina la necesidad de realizar búsquedas de nombres de servicios en los archivos tnsnames.ora cuando se conecta a una base de datos Oracle a través de una red TCP/IP . De hecho, no se requiere ningún sistema de nombres o directorios cuando se usa este método, ya que proporciona conectividad lista para usar. Amplía la funcionalidad del método de denominación de host al permitir que los clientes se conecten a una base de datos con un puerto opcional y un nombre de servicio además del nombre de host de la base de datos.
 
 
 ### F
 **------------F------------**
 
-**Forzadas en código** >
-
+**Forzadas en código** 
+> Forzar en el própio código ciertas configuraciones que pueden ser cambiadas también desde interfaz.
 
 **Frontales Web "Front end"**
 > Es la capa que se encuentra por encima del Back-end, ya que comprende menús desplegables, imágenes, íconos, colores, elementos gráficos, animaciones y, sin lugar a dudas, mejora la experiencia de navegación en el lado delantero o frontal.
@@ -144,11 +161,15 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 **GPL3**
 >  Licencia Pública General de GNU es una licencia de derecho de autor ampliamente usada en el mundo del software libre y código abierto,6​ y garantiza a los usuarios finales la libertad de usar, estudiar, compartir y modificar el software. 
 
+**Grupo de recursos**
+> Contenedor que almacena recursos relacionados para una solución de Azure. El grupo de recursos incluye recursos que desea administrar como grupo.
+
 ### H
 **------------H------------**
 
 **HPSA**
 > "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
+
 
 
 
@@ -173,8 +194,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Es un framework para la gestión de servicios.
 
 **ITIL** 
-> Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías 
-con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
+> Red de objetos físicos que llevan incorporados sensores, software y otras tecnologías con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas a través de internet.
 
 ### J
 **------------J------------**
@@ -229,7 +249,7 @@ con el fin de conectarse e intercambiar datos con otros dispositivos y sistemas 
 > es el tiempo medio de reparación, una de las métricas más utilizadas por los gestores de mantenimiento. Como su nombre indica, el MTTR representa el tiempo medio necesario para resolver fallos y reparar el activo que sufrió una avería, devolviéndole las condiciones normales de funcionamiento. El tiempo total de mantenimiento de un equipo comienza cuando ocurre el incidente y termina cuando el activo vuelve a su función normal.
 
 **Mean Time Between Failures (MTBF)** 
-> es el tiempo medio entre las averías de un activo, una métrica importante donde la tasa de indisponibilidad de los activos debe ser gestionada.
+> Es el tiempo medio entre las averías de un activo, una métrica importante donde la tasa de indisponibilidad de los activos debe ser gestionada.
 El MTBF se convierte en un indicador de rendimiento muy importante para los activos más críticos y esta métrica no prevé ningún mantenimiento programado, como inspecciones, recalibraciones o reemplazos de piezas preventivas.
 
 ### N
@@ -238,14 +258,21 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **NRF**
 > Solicitudes para ver flujos de conectividad.
 
+
+**NUBE PUBLICA**
+> es un modelo de TI cuyos servicios informáticos e infraestructura a la carta los gestiona un proveedor externo y se comparten con varias organizaciones a través de la red pública de Internet.
+
+**NUBE PRIVADA**
+> es un modelo de informática de nube en el que la infraestructura se dedica a una organización de un solo usuario. Una nube privada se puede alojar en el propio centro de datos de una organización, en una instalación de coubicación de terceros o a través de un proveedor de nube privada que ofrezca servicios de alojamiento de nube privada y que pueda ofrecer también infraestructura tradicional de nube multicliente, compartida y pública.
+
+**NOMBRE PERSISTENTES**
+> hace que la administración de dispositivos en el sistema sea más fácil al almacenar la asignación de nombres de dispositivos (por ejemplo, sda, sdb, y otros) y nombres de dispositivos persistentes (provistos por udev en /dev/disk/by-*/) en mensajes de kernel. Esto permite al administrador del sistema identificar los mensajes asociados con un dispositivo, incluso si el nombre del dispositivo cambia de un arranque a otro.
+
 ### Ñ
 **------------Ñ------------**
 
 ### O
 **------------O------------**
-
-**OMI** 
-> "Olimpiada Mexicana de Informática" es un concurso para jóvenes de nivel medio y superior, en el que se resuelven problemas mediante lógica a través de equipos informáticos.
 
 **Owner** 
 > Significa "Propietario", es decir, dueño de un elemento con permisos concretos.
@@ -256,6 +283,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **OSINT (Open Source INTelligence)**
 > Traducido como Inteligencia de Fuentes Abiertas, hace referencia al conjunto de técnicas y herramientas para recopilar información pública, analizar los datos y correlacionarlos convirtiéndolos en conocimiento útil.
 
+**OpEx**
+> Dinero que se invierte en servidios o productos y se factura al instante. No hay costo previo, ya que se para por un servicio o producto a medida que se usa.
 ### P
 **------------P------------**
 
@@ -287,19 +316,25 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **Query**
 > Es una petición precisa para obtener información en una base de datos o sistema de información.
 
-
+**QUORUM**
+> Un disco de quórum de clúster es el medio de almacenamiento en el que se almacena la base de datos de configuración para una red informática de clúster. La base de datos de configuración del clúster, también llamada quórum, le dice al clúster qué servidores físicos deben estar activos en un momento dado. El disco de quórum comprende un dispositivo de bloque compartido que permite el acceso simultáneo de lectura / escritura a todos los nodos de un clúster.
 
 ### R
 **------------R------------**
 
+**Recurso**
+> Elemento manejable que está disponible a través de Azure. Las Máquinas virtuales, redes, subredes, etc son ejemplos de recursos.
+
 **ReiserFS**
 > Es un sistema de archivos de propósito general, diseñado e implementacion de archivos de prósito general, diseñado e implementado por un equipo de la empresa Namesys, liderado por Hans Reiser.
 
+**RBAC AZURE**
+> El control de acceso basado en roles de Azure (Azure RBAC) ayuda a administrar quién tiene acceso a los recursos de Azure, qué pueden hacer con esos recursos y a qué áreas tienen acceso. Azure RBAC es un sistema de autorización integrado en Azure Resource Manager que proporciona una gestión de acceso detallada de los recursos de Azure. La forma de controlar el acceso a los recursos mediante Azure RBAC es asignar roles de Azure.
 
 ### S
 **------------S------------**
 
-**SAMBA**>
+**SAMBA**
 > Implementación libre del protocolo de archivos compartidos de Microsoft Windows (antiguamente llamado SMB, renombrado recientemente a CIFS) para sistemas de tipo UNIX. De esta forma, es posible que equipos con GNU/Linux, Mac OS X o Unix en general se vean como servidores o actúen como clientes en redes Windows.
 
 **SAP**
@@ -309,7 +344,6 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > "Synthetix" es una plataforma encargada de crear valores sintéticos que permiten interactuar con distintos activos como si se tratase de una representación nativa de los mismos pero en un mercado completamente descentralizado.
 
 **SCRUM**
-
 > Es un proceso en el que se aplican de manera regular un conjunto de buenas prácticas para trabajar colaborativamente, en equipo, y obtener el mejor resultado posible de un proyecto.
 
 **SDM**
@@ -321,12 +355,11 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **SLAs** 
 > Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
 
-**Servicios extendidos** >
+**Servicios extendidos** 
+> Protocolos y servicios que pertenecen a la capa de aplicación del modelo OSI y que son los más utilizados por los usuarios.
 
-
-**Sources (cambio)** >
-
-**SGCAM** >
+**SGCAM** 
+> Interlocución con clientes para fijar plan de acción, fechas de implementación y proceso formal de cambio IT (SGCAM en telefónica).
 
 **ServiceNow**
 >Herramienta de ticketing.
@@ -342,17 +375,20 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 ### T
 **------------T------------**
 
-**TLS 1.2** >
+**TLS 1.2** 
+> Protocolo encargado de la mayoria de las encriptaciones que se producen en la web.
 
+**TAGS "etiquetas en Azure"**
+> Las etiquetas se aplican a los recursos, grupos de recursos y suscripciones de Azure para organizarlos lógicamente por valores que tengan sentido para su organización. Cada etiqueta consta de un nombre y un par de valores. Por ejemplo, puede aplicar el nombre Entorno y el valor Producción a todos los recursos de producción.
 
-**Tridion** >
-
+**Tridion** 
+> Gestor de contenidos web que nos permite gestionar nuestras campañas de marketing online.
 
 ### U
 **------------U------------**
 
-**URL Stage** >
-
+**URL Stage** 
+> Dirección web de pruebas que se utiliza para probar los cambios antes de ponerlos en marcha (preproducción o preview).
 
 
 ### V
@@ -366,29 +402,32 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Una vApp es un grupo lógico de una o más máquinas virtuales (VM) relacionadas que se pueden iniciar como una sola entidad. Cuando se inicia una vApp, las máquinas virtuales contenidas en la vApp se inician en un orden predefinido por el usuario.
 
 
-**VDI** >
+**VDI**
+>Hace referencia al uso de máquinas virtuales para proporcionar y gestionar escritorios virtuales (Infraestructura de escritorios virtuales).
 
-
-**VPN** >
+**VPN** 
+> Una "Red Privada Virtual" es una tecnología que permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus propios equipos estuvieran conectados directamente a la red privada.
 
 
 
 ### W
 **------------W------------**
 
-**WAF de Akamai** >
- 
+**WAF de Akamai** 
+ > Firewall de Akamai (web application firewall).
 
 **Workaround**
 > Método temporal o solución alternativa.  Este tipo de soluciones se usan para superar inconvenientes de programación, implementación, hardware o comunicación, y suelen mantenerse hasta que el problema se corrija.
 
+**Well-Architected Framework**
+>  Es un conjunto de pautas y buenas prácticas para ayudar a los profesionales del cloud a diseñar y optimizar sus soluciones, además de operarlas de manera eficiente. Al adoptar por este framework, se puede  construir y desplegar soluciones de una manera más segura y eficiente.
 
 
 ### X
 **------------X------------**
 
 **XFS**
-> es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
+> Es un sistema de archivos de alto rendimiento creado por SGI para el sistema Irix , una implementación de Unix .
 
 ### Y
 **------------Y------------**
