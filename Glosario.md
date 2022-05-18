@@ -310,6 +310,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **Query**
 > Es una petición precisa para obtener información en una base de datos o sistema de información.
 
+**QUORUM**
+> Un disco de quórum de clúster es el medio de almacenamiento en el que se almacena la base de datos de configuración para una red informática de clúster. La base de datos de configuración del clúster, también llamada quórum, le dice al clúster qué servidores físicos deben estar activos en un momento dado. El disco de quórum comprende un dispositivo de bloque compartido que permite el acceso simultáneo de lectura / escritura a todos los nodos de un clúster.
 
 ### R
 **------------R------------**
