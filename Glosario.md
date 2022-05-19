@@ -389,6 +389,9 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **SERVIDOR BACKED**
 > almacena la información de la base de datos.
 
+**SOCKET TIMEOUT**
+> Los tiempos de espera de socket pueden ocurrir al intentar conectarse a un servidor remoto o durante la comunicación, especialmente las de larga duración . Pueden ser causados ​​por cualquier problema de conectividad en la red, como: Una partición de red que impide que las dos máquinas se comuniquen. La máquina remota fallando.
+
 ### T
 **------------T------------**
 
