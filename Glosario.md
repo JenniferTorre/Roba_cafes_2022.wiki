@@ -311,6 +311,9 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **Pi-hole**
 > Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
+**PROCESOS BATCH**
+>  es el proceso mediante el cual una computadora completa lotes de trabajos, a menudo simultáneamente, en orden secuencial y sin parar. También es un comando que garantiza que los trabajos grandes se calculen en partes pequeñas, para mejorar la eficiencia durante el proceso de depuración.
+
 ### Q
 **------------Q------------**
 
