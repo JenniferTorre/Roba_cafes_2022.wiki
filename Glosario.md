@@ -120,6 +120,12 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 
 **CRF**
 > 
+
+**CMR**
+> 
+
+**CSP**
+> Content Security Policy
 ### D
 **------------D------------**
 
@@ -311,9 +317,6 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **Pi-hole**
 > Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
-**PROCESOS BATCH**
->  es el proceso mediante el cual una computadora completa lotes de trabajos, a menudo simultáneamente, en orden secuencial y sin parar. También es un comando que garantiza que los trabajos grandes se calculen en partes pequeñas, para mejorar la eficiencia durante el proceso de depuración.
-
 ### Q
 **------------Q------------**
 
@@ -382,15 +385,6 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 **SLES for SAP**
 > SUSE Linux Enterprise Server (SLES) para aplicaciones SAP es la plataforma Linux líder para SAP HANA, SAP NetWeaver, SAP S/4HANA y SAP Business Applications que proporciona un rendimiento optimizado y un tiempo de inactividad reducido, así como implementaciones de sistemas SAP más rápidas.
-
-**SERVIDOR FRONTED**
-> alberga las aplicaciones "públicas" como web, servidor de correo, etcetera.
-
-**SERVIDOR BACKED**
-> almacena la información de la base de datos.
-
-**SOCKET TIMEOUT**
-> Los tiempos de espera de socket pueden ocurrir al intentar conectarse a un servidor remoto o durante la comunicación, especialmente las de larga duración . Pueden ser causados ​​por cualquier problema de conectividad en la red, como: Una partición de red que impide que las dos máquinas se comuniquen. La máquina remota fallando.
 
 ### T
 **------------T------------**
