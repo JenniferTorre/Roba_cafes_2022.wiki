@@ -380,6 +380,12 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **SLES for SAP**
 > SUSE Linux Enterprise Server (SLES) para aplicaciones SAP es la plataforma Linux líder para SAP HANA, SAP NetWeaver, SAP S/4HANA y SAP Business Applications que proporciona un rendimiento optimizado y un tiempo de inactividad reducido, así como implementaciones de sistemas SAP más rápidas.
 
+**SERVIDOR FRONTED**
+> alberga las aplicaciones "públicas" como web, servidor de correo, etcetera.
+
+**SERVIDOR BACKED**
+> almacena la información de la base de datos.
+
 ### T
 **------------T------------**
 
