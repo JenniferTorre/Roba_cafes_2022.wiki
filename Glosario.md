@@ -130,7 +130,7 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 **------------D------------**
 
 **DLL**
-> Es el término con el que se refiere a los archivos con código ejecutable que se carga bajo demanda de un programa por parte del sistema operativo.
+> Dynamic Link Library, conocidos como Bibliotecas de Enlaces Dinámicos, son una serie de archivos que constan de código ejecutable y demás partes de una app.
 
 **DMZ**
 > Zona desmilitarizada
