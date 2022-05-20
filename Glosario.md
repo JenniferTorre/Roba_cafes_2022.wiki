@@ -119,7 +119,7 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 > Inversión previa de dinero en infraestructura física, que se podrá deducir a lo largo del tiempo.
 
 **CRF**
-> 
+> Fichero de referencias cruzadas
 
 **CSP**
 > Content Security Policy
