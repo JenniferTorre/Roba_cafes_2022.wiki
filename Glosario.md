@@ -368,7 +368,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Acuerdos de nivel de servicio entre las empresas y sus proveedores de servicios digitales, definen los servicios que se monitorizan, sus condiciones, métricas correspondientes y objetivos.
 
 **SMR**
->
+>SMR o shingled magnetic recording es una técnica de grabación de datos en unidades HDD. Se utiliza para aumentar la densidad de almacenamiento y la capacidad general de las unidades de disco duro.
+
 **Servicios extendidos** 
 > Protocolos y servicios que pertenecen a la capa de aplicación del modelo OSI y que son los más utilizados por los usuarios.
 
