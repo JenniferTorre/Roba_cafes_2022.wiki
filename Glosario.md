@@ -88,7 +88,7 @@ En estos CDNs se replican los contenidos en diferentes redes y países, dirigien
 > Configuration Management Data Base es un repositorio que actúa como un almacén de datos, guardando la información acerca de su entorno de IT y de los componentes que se usan para prestar los servicios de IT. 
 
 **CMR**
->
+> Customer Relationship Management es un programa informático que nos permite organizar y gestionar todos los parámetros relacionados con nuestros clientes y que reúne información de cada proceso de venta individual, desde la captación del cliente hasta el análisis de satisfacción.
 
 **Coveo**
 > Motor de búsqueda de software como servicio, impulsado por inteligencia artificial.
