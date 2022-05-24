@@ -167,7 +167,7 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 
 
 **Fastly**
->
+> Es un proveedor, proveniente de USA, de servicios en la nube.
 ### G
 **------------G------------**
 
@@ -244,7 +244,7 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 
 
 **Log Analytics**
->
+> 
 ### M
 **------------M------------**
 
@@ -395,7 +395,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 
 **SPN**
->
+> (Service Principal Name) Es un identificador único para un servicio, cuya red tiene que usar Kerberos.
 ### T
 **------------T------------**
 
@@ -409,7 +409,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Gestor de contenidos web que nos permite gestionar nuestras campañas de marketing online.
 
 **Túnel SSH**
-> 
+>  Es un metodo de transporte de datos a traves de un "tunel" cifrado.
 ### U
 **------------U------------**
 
