@@ -46,6 +46,9 @@
 **Azure Resources Groups**
 > Son colecciones lógicas de máquinas virtuales, cuentas de almacenamiento, redes virtuales, aplicaciones web, bases de datos o servidores de bases de datos.
 
+
+**Agent Health**
+>
 ### B
 **------------B------------**
 
@@ -163,7 +166,8 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 > El balanceador de cargas F5 te garantiza el poder migrar en caso de que el servidor esté saturado o caido y te redirija el trafico a otros servidores para que puedan manejar la carga.
 
 
-
+**Fastly**
+>
 ### G
 **------------G------------**
 
@@ -179,7 +183,8 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 **HPSA**
 > "HP Server Automation" es un software que se utiliza para manejar toda la infraestructura del servidor (tanto física como virtual), bajo una sola administración.
 
-
+**Heartbeat**
+>
 
 
 ### I
@@ -237,6 +242,9 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 **Legacy "bios"**
 > El proceso de arranque utilizado por el firmware del BIOS.
 
+
+**Log Analytics**
+>
 ### M
 **------------M------------**
 
@@ -385,6 +393,9 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **SLES for SAP**
 > SUSE Linux Enterprise Server (SLES) para aplicaciones SAP es la plataforma Linux líder para SAP HANA, SAP NetWeaver, SAP S/4HANA y SAP Business Applications que proporciona un rendimiento optimizado y un tiempo de inactividad reducido, así como implementaciones de sistemas SAP más rápidas.
 
+
+**SPN**
+>
 ### T
 **------------T------------**
 
@@ -397,6 +408,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **Tridion** 
 > Gestor de contenidos web que nos permite gestionar nuestras campañas de marketing online.
 
+**Túnel SSH**
+> 
 ### U
 **------------U------------**
 
