@@ -323,6 +323,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **Pi-hole**
 > Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
+**Proyecto de obsolescencia**
+>
 ### Q
 **------------Q------------**
 
@@ -435,7 +437,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Una "Red Privada Virtual" es una tecnología que permite a los usuarios enviar y recibir datos a través de redes compartidas o públicas como si sus propios equipos estuvieran conectados directamente a la red privada.
 
 
-
+**Variables de entorno**
+>
 ### W
 **------------W------------**
 
