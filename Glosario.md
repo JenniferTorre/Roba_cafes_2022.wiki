@@ -324,7 +324,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Es una aplicación de bloqueo de anuncios en todo Linux y un rastreador de Internet que actúa como un alcantarillado de DNS y, opcionalmente, un servidor DHCP, diseñado para su uso en una red privada
 
 **Proyecto de obsolescencia**
->
+> La obsolesciencia es la programación de la vida util de un producto. En el entonrno de un proyecto, se controla la vida útil de dicho proyecto.
 ### Q
 **------------Q------------**
 
@@ -418,7 +418,8 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 **URL Stage** 
 > Dirección web de pruebas que se utiliza para probar los cambios antes de ponerlos en marcha (preproducción o preview).
 
-
+**Undo**
+> Es una hubicación en donde se guarda la informacion para poder hacer roolback.
 ### V
 **------------V------------**
 
@@ -438,7 +439,7 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 
 
 **Variables de entorno**
->
+> Sirve para cambiar el comportamiento de los procesos en ejecución.
 ### W
 **------------W------------**
 
