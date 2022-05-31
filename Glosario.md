@@ -471,4 +471,4 @@ El MTBF se convierte en un indicador de rendimiento muy importante para los acti
 > Es un comando de SUSE que hace la misma función que apt en Ubuntu.
 
 
-
+Prueba Capgemini 
