@@ -1,11 +1,11 @@
 # Documentación para la realización del Proyecto Capgemini 2022
 
-##AzureVM
+## AzureVM
 
-##Grafana
+## Grafana
 
-##PowerPoint
+## PowerPoint
 
-##Terraform
+## Terraform
 
-##WebAPP
+## WebAPP
