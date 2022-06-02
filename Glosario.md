@@ -149,7 +149,7 @@ Años después pasó a ser "CHG-MERIDIAN", convirtiéndose en uno de los princip
 **------------E------------**
 
 **EZCONNECT**
-> es el método de nomenclatura de fácil conexión de Oracle . EZCONNECT elimina la necesidad de realizar búsquedas de nombres de servicios en los archivos tnsnames.ora cuando se conecta a una base de datos Oracle a través de una red TCP/IP . De hecho, no se requiere ningún sistema de nombres o directorios cuando se usa este método, ya que proporciona conectividad lista para usar. Amplía la funcionalidad del método de denominación de host al permitir que los clientes se conecten a una base de datos con un puerto opcional y un nombre de servicio además del nombre de host de la base de datos.
+> Es el método de nomenclatura de fácil conexión de Oracle. EZCONNECT elimina la necesidad de realizar búsquedas de nombres de servicios en los archivos tnsnames.ora cuando se conecta a una base de datos Oracle a través de una red TCP/IP. De hecho, no se requiere ningún sistema de nombres o directorios cuando se usa este método, ya que proporciona conectividad lista para usar. Amplía la funcionalidad del método de denominación de host al permitir que los clientes se conecten a una base de datos con un puerto opcional y un nombre de servicio además del nombre de host de la base de datos.
 
 
 ### F
